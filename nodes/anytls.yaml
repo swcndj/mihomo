@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 5073 TW
+    name: 5029 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 5074 HK
+    name: 5030 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -20,7 +20,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 5075 TW
+    name: 5031 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -29,7 +29,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 5076 HK
+    name: 5032 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -38,7 +38,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 5078 TW
+    name: 5034 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -47,7 +47,7 @@ proxies:
     sni: images.ctfassets.net
     skip-cert-verify: true
   - type: anytls
-    name: 5079 TW
+    name: 5035 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -56,7 +56,7 @@ proxies:
     sni: px.ads.linkedin.com
     skip-cert-verify: true
     client-fingerprint: chrome
-  - name: 5161 TW
+  - name: 5115 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -64,39 +64,23 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 5250 TW
-    password: 69c9d0af-5370-4175-8cef-aa7e3b1a6381
-    port: 443
-    server: signal.frnhk.xyz
+  - name: 5200 KR
+    password: 967fbc94-fccd-46c2-9241-be92d4906186
+    port: 1661
+    server: u2xak.mjanyt.com
     skip-cert-verify: true
-    sni: signal.frnhk.xyz
+    sni: any.mjanyt.com
     type: anytls
     udp: true
-  - name: 5257 HK
-    password: 934f37d8-efdc-4bb2-9cd3-d55ae5de6213
-    port: 443
-    server: signal.lovehk.xyz
+  - name: 5201 KR
+    password: 967fbc94-fccd-46c2-9241-be92d4906186
+    port: 1662
+    server: u2xak.mjanyt.com
     skip-cert-verify: true
-    sni: signal.lovehk.xyz
+    sni: any.mjanyt.com
     type: anytls
     udp: true
-  - name: 5540 TW
-    password: 1fe082ef-9dce-4481-ae92-fbd53cf2f679
-    port: 57180
-    server: media.gosthk.site
-    skip-cert-verify: true
-    sni: media.gosthk.site
-    type: anytls
-    udp: true
-  - name: 5541 TW
-    password: 487be461-690d-480a-a59d-f46b10524e11
-    port: 57180
-    server: turn.gosthk.site
-    skip-cert-verify: true
-    sni: turn.gosthk.site
-    type: anytls
-    udp: true
-  - name: 5542 KR
+  - name: 5202 KR
     password: 967fbc94-fccd-46c2-9241-be92d4906186
     port: 1665
     server: u2xak.mjanyt.com
@@ -104,19 +88,26 @@ proxies:
     sni: any.mjanyt.com
     type: anytls
     udp: true
-  - name: 5543 KR
-    server: u2xak.mjanyt.com
-    port: 1661
-    type: anytls
-    password: 967fbc94-fccd-46c2-9241-be92d4906186
-    udp: true
-    sni: any.mjanyt.com
+  - name: 5203 TW
+    password: 1fe082ef-9dce-4481-ae92-fbd53cf2f679
+    port: 57180
+    server: media.gosthk.site
     skip-cert-verify: true
-  - name: 5544 KR
-    server: u2xak.mjanyt.com
-    port: 1662
+    sni: media.gosthk.site
     type: anytls
-    password: 967fbc94-fccd-46c2-9241-be92d4906186
     udp: true
-    sni: any.mjanyt.com
+  - name: 5205 HK
+    password: e747a3a6-1759-4211-a759-75e0ef2ea52b
+    port: 443
+    server: signal.lovehk.xyz
     skip-cert-verify: true
+    sni: signal.lovehk.xyz
+    type: anytls
+    udp: true
+  - name: 5206 HK
+    type: anytls
+    server: theme.lovehk.xyz
+    port: 443
+    password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
+    udp: true
+    sni: theme.lovehk.xyz
