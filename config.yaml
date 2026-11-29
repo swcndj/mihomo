@@ -38,8 +38,8 @@ dns:
     - https://223.5.5.5/dns-query#h3=true
     - https://doh.pub/dns-query
   nameserver-policy:
-    'rule-set:ads-AWAvenue,category-ads-all,reject': rcode://success
-    'rule-set:cloudflare,github,google,x,meta,telegram,netflix,spotify,category-ai-!cn,category-ip-geo-detect,gfw,proxy':
+    'rule-set:ads-AWAvenue,category-ads,reject': rcode://success
+    'rule-set:category-ai,cloudflare,github,youtube,google,x,meta,telegram,disney,netflix,spotify,gfw,proxy':
       - https://dns.google/dns-query#disable-ipv6=true
       - https://cloudflare-dns.com/dns-query#disable-ipv6=true
   nameserver:
@@ -113,17 +113,17 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
-  category-ads-all:
+  category-ads:
     type: http
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"
-    path: ./rules/category-ads-all.mrs
+    path: ./rules/category-ads.mrs
     interval: 86400
     behavior: domain
     format: mrs
-  category-ai-!cn:
+  category-ai:
     type: http
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"
-    path: ./rules/category-ai-!cn.mrs
+    path: ./rules/category-ai.mrs
     interval: 86400
     behavior: domain
     format: mrs
@@ -306,10 +306,10 @@ rules:
   - RULE-SET,private_ip,DIRECT,no-resolve
   # 广告拒绝
   - RULE-SET,ads-AWAvenue,REJECT
-  - RULE-SET,category-ads-all,REJECT
+  - RULE-SET,category-ads,REJECT
   - RULE-SET,reject,REJECT
   # 分流规则
-  - RULE-SET,category-ai-!cn,自动选择
+  - RULE-SET,category-ai,自动选择
   - RULE-SET,cloudflare,自动选择
   - RULE-SET,cloudflare_ip,自动选择,no-resolve
   - RULE-SET,github,自动选择
