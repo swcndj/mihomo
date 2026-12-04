@@ -84,11 +84,20 @@ proxy-providers:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 300
+  nodes_wireguard:
+    type: http
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/wireguard.yaml"
+    interval: 10800
+    path: ./providers/nodes_wireguard.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
 # ======================================== 代理组 ========================================
 proxy-groups:
-  - {name: 优选1, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[135]\s'}
-  - {name: 优选2, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[024]\s'}
-  - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[6789]\s'}
+  - {name: 优选1, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[135]\s'}
+  - {name: 优选2, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[024]\s'}
+  - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[6789]\s'}
   - {name: 负载均衡, type: load-balance, strategy: sticky-sessions, proxies: [优选1, 优选2, 优选3]}
 # ======================================== 规则订阅 ========================================
 rule-providers:
