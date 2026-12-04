@@ -1,19 +1,19 @@
 proxies:
-  - name: 472 US
+  - name: 463 US
     port: 9002
     server: 138.199.35.213
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 474 FR
+  - name: 466 FR
     port: 9443
     server: 213.139.9.142
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 481 NL
+  - name: 472 NL
     password: "null"
     port: 9002
     server: 84.17.47.147
@@ -22,7 +22,7 @@ proxies:
     type: http
     username: "null"
     udp: true
-  - name: 485 DE
+  - name: 477 DE
     password: None
     port: 443
     server: 149.36.50.1
@@ -30,7 +30,7 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 502 DE
+  - name: 493 DE
     password: None
     port: 443
     server: 79.127.156.177
@@ -39,7 +39,7 @@ proxies:
     type: http
     username: ""
     udp: true
-  - name: 503 US
+  - name: 495 US
     password: None
     port: 443
     server: 149.22.88.65
@@ -47,21 +47,21 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 504 NO
+  - name: 496 NO
     port: 9443
     server: 146.70.170.210
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 507 FR
+  - name: 499 FR
     port: 6103
     server: 87.98.174.157
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: 517 DE
+  - name: 509 DE
     password: None
     port: 443
     server: 149.36.50.157
@@ -69,7 +69,7 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 519 NL
+  - name: 511 NL
     password: None
     port: 9002
     server: 84.17.47.148
@@ -77,7 +77,7 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 522 NL
+  - name: 514 NL
     password: None
     port: 443
     server: 51.158.243.91
@@ -85,7 +85,7 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 524 US
+  - name: 518 US
     password: "null"
     port: 443
     server: 23.133.176.14
@@ -94,376 +94,7 @@ proxies:
     type: http
     username: "null"
     udp: true
-  - name: 547 US
-    password: None
-    port: 9002
-    server: 138.199.35.212
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 551 US
-    port: 9002
-    server: 138.199.35.209
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 580 NL
-    port: 443
-    server: 5.255.125.188
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 582 GB
-    password: ""
-    port: 9443
-    server: 37.221.113.162
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ""
-    udp: true
-  - name: 583 US
-    password: "null"
-    port: 9002
-    server: 138.199.35.197
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 585 DE
-    password: None
-    port: 9002
-    server: 158.173.154.3
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ""
-    udp: true
-  - name: 587 US
-    password: None
-    port: 9002
-    server: 138.199.35.202
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 591 US
-    port: 443
-    server: 137.175.22.16
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 592 GB
-    port: 443
-    server: 212.102.63.31
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 593 NL
-    port: 19362
-    server: 51.159.225.197
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 594 DE
-    password: "null"
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 595 NL
-    port: 443
-    server: 185.140.209.235
-    skip-cert-verify: true
-    sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
-    tls: true
-    type: http
-    udp: true
-  - name: 602 DE
-    password: "null"
-    port: 443
-    server: 159.69.94.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 604 ES
-    port: 443
-    server: 130.195.250.34
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 605 CA
-    port: 9443
-    server: 149.88.98.81
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 607 US
-    password: None
-    port: 9002
-    server: 138.199.35.195
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 612 DE
-    password: "null"
-    port: 9002
-    server: 158.173.154.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 614 GB
-    port: 9443
-    server: 84.233.178.33
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 616 CA
-    port: 443
-    server: 206.223.161.47
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 618 GB
-    port: 9443
-    server: 84.17.50.214
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 627 ES
-    port: 443
-    server: 130.195.250.18
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 628 DE
-    port: 443
-    server: 152.233.20.206
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 632 DK
-    password: None
-    port: 443
-    server: 185.245.84.50
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 635 NL
-    password: "null"
-    port: 9002
-    server: 84.17.47.124
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 637 NL
-    password: "null"
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-    udp: true
-  - name: 639 GB
-    password: None
-    port: 443
-    server: 212.102.63.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 641 NL
-    password: e4b72b531a2d10900519
-    port: 443
-    server: 82.196.9.7
-    sni: 52c40907.acsnet.co
-    tls: true
-    type: http
-    username: testuser1
-    udp: true
-  - name: 644 CA
-    password: None
-    port: 443
-    server: 206.223.183.13
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ""
-    udp: true
-  - name: 645 HK
-    port: 3128
-    server: 119.28.24.235
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 647 US
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 652 FR
-    password: None
-    port: 8081
-    server: 31.32.19.111
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ""
-    udp: true
-  - name: 656 GB
-    port: 443
-    server: 37.120.233.18
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 664 US
-    port: 443
-    server: 162.217.114.50
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 671 IE
-    port: 443
-    server: 149.88.96.12
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 673 NL
-    password: None
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 675 US
-    port: 443
-    server: 38.247.141.135
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 677 DE
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 680 DE
-    port: 443
-    server: 185.44.107.166
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 681 US
-    port: 443
-    server: 38.28.185.222
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 687 IE
-    port: 443
-    server: 149.88.96.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 1268 US
-    password: "null"
-    port: 443
-    server: 172.64.68.89
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-  - name: 1269 US
-    port: 9443
-    server: 38.95.111.226
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: 1270 US
-    port: 443
-    server: 149.88.21.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: 1271 US
-    password: "null"
-    port: 9002
-    server: 138.199.35.206
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: "null"
-  - name: 1281 GB
-    port: 443
-    server: 37.120.233.50
-    skip-cert-verify: true
-    tls: true
-    type: http
-  - name: 1288 IE
-    port: 443
-    server: 34.249.214.108
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 1289 IE
-    port: 443
-    server: 18.200.158.139
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 1290 NL
-    password: None
-    port: 9002
-    server: 84.17.47.149
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: 1291 NL
+  - name: 529 NL
     password: None
     port: 9002
     server: 84.17.47.123
@@ -471,42 +102,229 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: 2053 AU
+  - name: 530 ES
+    password: None
+    port: 443
+    server: 130.195.250.34
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 538 US
+    port: 443
+    server: 23.169.224.34
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 539 US
+    password: "null"
+    port: 9002
+    server: 138.199.35.202
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: "null"
+    udp: true
+  - name: 548 US
+    port: 9002
+    server: 138.199.35.204
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 550 GB
+    password: None
+    port: 9443
+    server: 84.17.50.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 551 NL
+    password: None
+    port: 443
+    server: 5.255.118.82
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 574 DE
+    port: 9002
+    server: 158.173.154.3
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 603 US
+    password: None
+    port: 9002
+    server: 138.199.35.212
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 608 US
+    port: 9002
+    server: 138.199.35.209
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1173 US
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1186 DE
+    port: 9002
+    server: 158.173.154.1
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1187 DE
+    password: None
+    port: 9002
+    server: 158.173.154.4
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1188 DE
+    port: 9002
+    server: 158.173.154.5
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1189 GB
+    port: 443
+    server: 212.102.63.31
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1190 IE
+    port: 443
+    server: 34.249.214.108
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1191 IE
+    port: 443
+    server: 18.200.158.139
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1192 NL
+    port: 443
+    server: 149.36.51.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1193 NL
+    password: "null"
+    port: 9002
+    server: 84.17.47.125
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: "null"
+  - name: 1194 NL
+    password: None
+    port: 9002
+    server: 84.17.47.149
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1195 NL
+    port: 9002
+    server: 84.17.47.124
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: 1972 AU
     type: http
     server: 103.62.50.130
     port: 443
     skip-cert-verify: true
     tls: true
-  - name: 2645 US
-    server: 138.199.35.217
-    port: 9002
+  - name: 2623 US
+    server: 172.64.68.89
+    port: 443
     type: http
     username: "null"
     password: "null"
     tls: true
     skip-cert-verify: false
-  - name: 2646 US
+  - name: 2624 US
     server: 149.102.227.91
     port: 9443
     type: http
     tls: true
     skip-cert-verify: false
-  - name: 4484 US
-    password: "null"
-    port: 9002
-    server: 138.199.35.219
-    skip-cert-verify: true
-    sni: 138.199.35.219
+  - name: 2625 US
+    server: 38.95.111.226
+    port: 9443
+    type: http
     tls: true
+    skip-cert-verify: false
+  - name: 2626 US
+    server: 149.88.21.129
+    port: 443
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 2627 US
+    server: 138.199.35.219
+    port: 9002
     type: http
     username: "null"
-  - name: 4486 RU
-    port: 9443
-    server: 192.159.101.174
-    skip-cert-verify: true
+    password: "null"
     tls: true
+    skip-cert-verify: false
+  - name: 2628 US
+    server: 138.199.35.206
+    port: 9002
     type: http
-  - name: 4524 US
+    username: "null"
+    password: "null"
+    tls: true
+    skip-cert-verify: false
+  - name: 2629 GB
+    server: 37.120.233.50
+    port: 443
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 2630 US
+    server: 138.199.35.197
+    port: 9002
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 2631 RU
+    server: 192.159.101.174
+    port: 9443
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 2632 US
+    server: 138.199.35.195
+    port: 9002
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 4512 US
     password: "null"
     port: 9002
     server: 138.199.35.198
@@ -515,86 +333,58 @@ proxies:
     tls: true
     type: http
     username: "null"
-  - name: 4537 US
+  - name: 4523 US
     type: http
-    server: 137.175.22.29
+    server: 162.243.146.243
     port: 443
+    username: testuser1
+    password: e4b72b531a2d10900519
     tls: true
+    sni: a2f392f3.acsnet.co
     skip-cert-verify: true
-  - name: 4538 US
-    type: http
-    server: 38.28.185.143
-    port: 443
-    tls: true
-    skip-cert-verify: true
-  - name: 4539 NL
-    type: http
-    server: 51.159.225.196
-    port: 23856
-    username: "null"
-    password: "null"
-    tls: true
-    skip-cert-verify: true
-  - name: 4540 US
-    type: http
-    server: 138.199.35.210
-    port: 9002
-    tls: true
-    sni: 138.199.35.210
-    skip-cert-verify: true
-  - name: 4541 US
+  - name: 4524 US
     type: http
     server: 138.199.35.215
     port: 9002
-    tls: true
-    sni: 138.199.35.215
-    skip-cert-verify: true
-  - name: 4542 US
-    type: http
-    server: 209.148.53.153
-    port: 8090
     username: "null"
-    password: None
-    tls: true
-    sni: 209.148.53.153
-    skip-cert-verify: true
-  - name: 4544 US
-    type: http
-    server: 45.150.164.18
-    port: 8443
+    password: "null"
     tls: true
     skip-cert-verify: true
-  - name: 4545 KR
+  - name: 4525 US
     type: http
-    server: 152.69.230.221
+    server: 137.175.22.120
+    port: 443
+    tls: true
+    sni: 137.175.22.120
+    skip-cert-verify: true
+  - name: 4526 US
+    type: http
+    server: 137.175.77.35
     port: 443
     tls: true
     skip-cert-verify: true
-  - name: 4567 US
-    password: "null"
-    port: 9002
+  - name: 4527 US
+    type: http
     server: 138.199.35.220
-    skip-cert-verify: true
-    tls: true
-    type: http
+    port: 9002
     username: "null"
-  - name: 4568 NL
     password: "null"
-    port: 9002
-    server: 84.17.47.146
-    skip-cert-verify: true
     tls: true
-    type: http
-    username: "null"
-  - name: 4570 US
-    password: None
-    port: 9002
-    server: 138.199.35.216
+    sni: 138.199.35.220
     skip-cert-verify: true
-    tls: true
+  - name: 4528 HK
     type: http
-    username: "null"
-  - name: 4687 US
+    server: 119.28.24.235
+    port: 3128
+    tls: true
+    skip-cert-verify: true
+  - name: 4529 SG
+    type: http
+    server: 154.26.139.24
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: 4591 US
     password: "null"
     port: 443
     server: efr-marktplatz.club
@@ -603,89 +393,15 @@ proxies:
     username: "null"
     udp: true
     sni: efr-marktplatz.club
-  - name: 4693 US
+  - name: 4676 US
+    password: 16955d72-1794-11f0-a035-f23c95b6f51d
     port: 443
-    server: fullmanfirm.icu
-    skip-cert-verify: true
-    sni: fullmanfirm.icu
-    tls: true
-    type: http
-    udp: true
-  - name: 4694 US
-    port: 443
-    server: jewelscollecti.icu
-    skip-cert-verify: true
-    sni: jewelscollecti.icu
-    tls: true
-    type: http
-    udp: true
-  - name: 4696 US
-    port: 443
-    server: voteshirleysew.club
-    sni: voteshirleysew.club
-    tls: true
-    type: http
-    udp: true
-  - name: 4699 US
-    password: None
-    port: 443
-    server: tzoa.fun
-    skip-cert-verify: false
-    tls: true
-    type: http
-    udp: true
-    sni: tzoa.fun
-  - name: 4700 US
-    password: ""
-    port: 443
-    server: zebpay.site
+    server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
     skip-cert-verify: true
     tls: true
     type: http
-    username: ""
-    udp: true
-    sni: zebpay.site
-  - name: 4782 GB
-    password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-    port: 443
-    server: b7342ec0-t9zts0-tnkuks-wujn.uk.oshuawei.com
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-  - name: 4783 GB
-    server: 5b33bfe4-tdups0-tf8z9r-1pr35.uk.oshuawei.com
-    port: 443
-    type: http
-    username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-    password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-    tls: true
-    skip-cert-verify: false
-  - name: 4796 US
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 443
-    server: usgp1-cdn-route.couldflare-cdn.com
-    tls: true
-    type: http
-    udp: true
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-  - name: 4810 KR
-    type: http
-    server: 701489ed-t9zts0-tan99f-1rdqg.kr.oshuawei.com
-    port: 31433
-    password: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-    sni: 701489ed-t9zts0-tan99f-1rdqg.kr.oshuawei.com
-    tls: true
-    username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-  - name: 4818 US
-    type: http
-    server: 65d28bb6-t9zts0-tan99f-1rdqg.sjc.oshuawei.com
-    port: 443
-    password: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-    sni: 65d28bb6-t9zts0-tan99f-1rdqg.sjc.oshuawei.com
-    tls: true
-    username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-  - name: 4821 US
+    username: 16955d72-1794-11f0-a035-f23c95b6f51d
+  - name: 4677 US
     type: http
     server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
     port: 443
@@ -693,7 +409,7 @@ proxies:
     sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
     tls: true
     username: 1b609740-eec2-11ef-8543-f23c93136cb3
-  - name: 4822 US
+  - name: 4678 US
     type: http
     server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
     port: 5443
@@ -701,15 +417,31 @@ proxies:
     sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
     tls: true
     username: 1b609740-eec2-11ef-8543-f23c93136cb3
-  - name: 4823 US
-    password: 16955d72-1794-11f0-a035-f23c95b6f51d
-    port: "443"
-    server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
-    skip-cert-verify: true
+  - name: 4687 US
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: usgp1-cdn-route.couldflare-cdn.com
     tls: true
     type: http
-    username: 16955d72-1794-11f0-a035-f23c95b6f51d
-  - name: 4827 US
+    udp: true
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+  - name: 4701 KR
+    type: http
+    server: 701489ed-t9zts0-tan99f-1rdqg.kr.oshuawei.com
+    port: 31433
+    password: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
+    sni: 701489ed-t9zts0-tan99f-1rdqg.kr.oshuawei.com
+    tls: true
+    username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
+  - name: 4711 US
+    type: http
+    server: 65d28bb6-t9zts0-tan99f-1rdqg.sjc.oshuawei.com
+    port: 443
+    password: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
+    sni: 65d28bb6-t9zts0-tan99f-1rdqg.sjc.oshuawei.com
+    tls: true
+    username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
+  - name: 4717 US
     type: http
     server: d6a15dd2-tegxs0-tejxhc-1rdqg.se.oshuawei.com
     port: 443
@@ -717,7 +449,7 @@ proxies:
     sni: d6a15dd2-tegxs0-tejxhc-1rdqg.se.oshuawei.com
     tls: true
     username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-  - name: 4844 FR
+  - name: 4737 FR
     type: http
     server: fe01bdcc-t9zts0-tan99f-1rdqg.fr.oshuawei.com
     port: 443
@@ -725,27 +457,42 @@ proxies:
     sni: fe01bdcc-t9zts0-tan99f-1rdqg.fr.oshuawei.com
     tls: true
     username: 2b57ec48-0da4-11ef-8f35-f23c913c8d2b
-  - name: 5069 TW
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    skip-cert-verify: false
-    sni: twmoon1-cdn-route.couldflare-cdn.com
-    tls: true
+  - name: 4738 FR
     type: http
-    udp: true
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-  - name: 5070 JP
+    server: 8a7d3033-ta1og0-ta5i1s-1j61y.fr.oshuawei.com
     port: 443
-    server: fan.571589.xyz
+    username: f13f964e-f06c-11ec-a858-f23c91cfbbc9
+    password: f13f964e-f06c-11ec-a858-f23c91cfbbc9
     tls: true
+    skip-cert-verify: true
+  - name: 4789 TW
+    server: twmoon1-cdn-route.couldflare-cdn.com
+    port: 1443
     type: http
-  - name: 5072 US
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    password: exaxgqkKkd0TAMrCxeonWg==
+    tls: true
+    skip-cert-verify: false
+  - name: 4790 JP
+    server: fan.571589.xyz
+    port: 443
+    type: http
+    tls: true
+    skip-cert-verify: false
+  - name: 4791 GB
+    server: b7342ec0-t9zts0-tnkuks-wujn.uk.oshuawei.com
+    port: 443
+    type: http
+    username: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
+    password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
+    tls: true
+    skip-cert-verify: false
+  - name: 4988 US
     port: 443
     server: fan.226278.xyz
     tls: true
     type: http
-  - name: 5073 NL
+  - name: 4989 NL
     password: freeuser1
     port: 9251
     server: nl205.freeconnect.link
@@ -753,3 +500,24 @@ proxies:
     tls: true
     type: http
     username: freeuser1
+  - name: 4991 US
+    type: http
+    server: brd.superproxy.io
+    port: 44445
+    username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-75.153.114.210
+    password: 8ad5eunh3y35
+    tls: true
+  - name: 4992 US
+    type: http
+    server: fan.365747.xyz
+    port: 443
+    username: "null"
+    password: "null"
+    tls: true
+  - name: 4993 US
+    type: http
+    server: fan.596189.xyz
+    port: 443
+    tls: true
+    sni: fan.596189.xyz
+    skip-cert-verify: true
