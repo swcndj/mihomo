@@ -95,9 +95,9 @@ proxy-providers:
       interval: 300
 # ======================================== 代理组 ========================================
 proxy-groups:
-  - {name: 优选1, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[135]\s'}
-  - {name: 优选2, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[024]\s'}
-  - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[6789]\s'}
+  - {name: 优选1, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[036]\s'}
+  - {name: 优选2, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[147]\s'}
+  - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http, nodes_wireguard], filter: '^\d*[2589]\s'}
   - {name: 负载均衡, type: load-balance, strategy: sticky-sessions, proxies: [优选1, 优选2, 优选3]}
 # ======================================== 规则订阅 ========================================
 rule-providers:
