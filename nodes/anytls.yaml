@@ -1,5 +1,5 @@
 proxies:
-  - name: 1178 US
+  - name: 4509 US
     password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
     port: 35001
     server: 104.223.109.230
@@ -8,7 +8,7 @@ proxies:
     type: anytls
     udp: true
   - type: anytls
-    name: 4533 TW
+    name: 4552 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -18,17 +18,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4534 TW
-    server: a54ge.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - type: anytls
-    name: 4535 HK
+    name: 4553 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -38,7 +28,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4536 TW
+    name: 4554 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -47,24 +37,27 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4537 HK
-    server: ibsdsf.df6h451rh.xin
+    name: 4555 TW
+    server: a54ge.df6h451rh.xin
     port: 443
-    password: 2902c46c8493
+    password: 0324fbc29561
+    udp: true
     tls: true
     servername: docs.microsoft.com
     sni: docs.microsoft.com
-    skip-cert-verify: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
   - type: anytls
-    name: 4538 TW
-    server: sdf65h46wr.df6h451rh.xin
+    name: 4556 HK
+    server: ibsdsf.df6h451rh.xin
     port: 443
-    password: 0324fbc29561
+    password: 2902c46c8493
+    udp: true
     tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-  - name: 4590 TW
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - name: 4607 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -72,17 +65,15 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - fingerprint: ""
-    name: 4685 FR
+  - name: 4726 FR
     password: dongtaiwang.com
     port: 23550
     server: ip5.934618.xyz
-    skip-cert-verify: false
+    skip-cert-verify: true
     sni: ip5.934618.xyz
     type: anytls
     udp: true
-    username: dongtaiwang.com
-  - name: 4977 HK
+  - name: 5046 HK
     password: 4c5cde65-1d74-4657-9813-85fa09d0107f
     port: 443
     server: theme.lovehk.xyz
@@ -90,7 +81,7 @@ proxies:
     sni: theme.lovehk.xyz
     type: anytls
     udp: true
-  - name: 4978 HK
+  - name: 5047 HK
     password: 2f21df75-07dd-4205-a040-d2a56fe82be2
     port: 443
     server: signal.lovehk.xyz
@@ -98,11 +89,19 @@ proxies:
     sni: signal.lovehk.xyz
     type: anytls
     udp: true
-  - name: 5009 TW
-    server: media.gosthk.site
-    port: 57180
+  - name: 5048 HK
+    server: im.lovehk.xyz
+    port: 443
     type: anytls
-    password: cc9b1c36-62ea-4f92-91f6-db4fc0db8a7d
+    password: 186f91b5-400a-40aa-9c47-d811865a358c
     udp: true
-    sni: media.gosthk.site
+    sni: im.lovehk.xyz
     skip-cert-verify: true
+  - name: 5057 TW
+    password: 0324fbc29561
+    port: 443
+    server: sdf65h46wr.df6h451rh.xin
+    skip-cert-verify: true
+    sni: images.ctfassets.net
+    type: anytls
+    udp: true
