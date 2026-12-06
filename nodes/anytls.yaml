@@ -1,6 +1,14 @@
 proxies:
+  - name: 1178 US
+    password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+    port: 35001
+    server: 104.223.109.230
+    skip-cert-verify: true
+    sni: bing.com
+    type: anytls
+    udp: true
   - type: anytls
-    name: 4440 TW
+    name: 4533 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +18,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4441 TW
+    name: 4534 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -20,7 +28,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4442 HK
+    name: 4535 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -30,7 +38,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4443 TW
+    name: 4536 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -39,7 +47,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4444 HK
+    name: 4537 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -48,7 +56,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4445 TW
+    name: 4538 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -56,7 +64,7 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 4488 TW
+  - name: 4590 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -64,18 +72,37 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 4881 HK
+  - fingerprint: ""
+    name: 4685 FR
+    password: dongtaiwang.com
+    port: 23550
+    server: ip5.934618.xyz
+    skip-cert-verify: false
+    sni: ip5.934618.xyz
     type: anytls
-    server: im.lovehk.xyz
-    port: 443
-    password: 186f91b5-400a-40aa-9c47-d811865a358c
     udp: true
-    sni: im.lovehk.xyz
-  - name: 4882 HK
+    username: dongtaiwang.com
+  - name: 4977 HK
+    password: 4c5cde65-1d74-4657-9813-85fa09d0107f
+    port: 443
+    server: theme.lovehk.xyz
+    skip-cert-verify: true
+    sni: theme.lovehk.xyz
     type: anytls
+    udp: true
+  - name: 4978 HK
+    password: 2f21df75-07dd-4205-a040-d2a56fe82be2
+    port: 443
     server: signal.lovehk.xyz
-    port: 443
-    password: b7258092-f3c8-4e60-84a0-4277f8f50141
-    udp: true
+    skip-cert-verify: true
     sni: signal.lovehk.xyz
+    type: anytls
+    udp: true
+  - name: 5009 TW
+    server: media.gosthk.site
+    port: 57180
+    type: anytls
+    password: cc9b1c36-62ea-4f92-91f6-db4fc0db8a7d
+    udp: true
+    sni: media.gosthk.site
     skip-cert-verify: true
