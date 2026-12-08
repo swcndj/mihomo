@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 4643 TW
+    name: 4545 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,17 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4644 TW
-    server: a54ge.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - type: anytls
-    name: 4645 HK
+    name: 4546 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -30,7 +20,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4646 TW
+    name: 4547 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -39,7 +29,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4647 HK
+    name: 4548 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -48,7 +38,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4648 TW
+    name: 4549 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -56,7 +46,18 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 4673 TW
+  - type: anytls
+    name: 4550 TW
+    server: a54ge.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - name: 4598 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -64,7 +65,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 4681 DE
+  - name: 4606 DE
     server: de004.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -72,7 +73,7 @@ proxies:
     udp: true
     sni: de004.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4682 GB
+  - name: 4607 GB
     server: gb002.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -80,7 +81,15 @@ proxies:
     udp: true
     sni: gb002.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4683 SG
+  - name: 4608 GB
+    server: gb011.fjolskylduoryggisverndar.com
+    port: 443
+    type: anytls
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    udp: true
+    sni: gb011.fjolskylduoryggisverndar.com
+    skip-cert-verify: true
+  - name: 4609 SG
     server: sg001.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -88,7 +97,7 @@ proxies:
     udp: true
     sni: sg001.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4684 US
+  - name: 4610 US
     server: us014.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -96,7 +105,7 @@ proxies:
     udp: true
     sni: us014.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4685 US
+  - name: 4611 US
     server: us010.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -104,7 +113,7 @@ proxies:
     udp: true
     sni: us010.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4686 HK
+  - name: 4612 HK
     server: hk002.fjolskylduoryggisverndar.com
     port: 443
     type: anytls
@@ -112,43 +121,11 @@ proxies:
     udp: true
     sni: hk002.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 4799 GB
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: gb011.fjolskylduoryggisverndar.com
-    skip-cert-verify: true
-    sni: gb011.fjolskylduoryggisverndar.com
-    type: anytls
-    udp: true
-  - name: 4801 FR
+  - name: 5052 FR
     password: dongtaiwang.com
     port: 23550
     server: ip5.934618.xyz
     skip-cert-verify: true
     sni: ip5.934618.xyz
-    type: anytls
-    udp: true
-  - name: 5155 HK
-    password: 760fee73-e5fa-49ee-8609-a931498e8c25
-    port: 443
-    server: im.lovehk.xyz
-    skip-cert-verify: true
-    sni: im.lovehk.xyz
-    type: anytls
-    udp: true
-  - name: 5156 HK
-    password: b7258092-f3c8-4e60-84a0-4277f8f50141
-    port: 443
-    server: signal.lovehk.xyz
-    skip-cert-verify: true
-    sni: signal.lovehk.xyz
-    type: anytls
-    udp: true
-  - name: 5157 HK
-    password: 760fee73-e5fa-49ee-8609-a931498e8c25
-    port: 443
-    server: theme.lovehk.xyz
-    skip-cert-verify: true
-    sni: theme.lovehk.xyz
     type: anytls
     udp: true
