@@ -39,7 +39,7 @@ dns:
     - https://doh.pub/dns-query
   nameserver-policy:
     'rule-set:ads-AWAvenue,category-ads,reject': rcode://success
-    'rule-set:category-ai,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,netflix,disney,gfw,proxy':
+    'rule-set:proxy,category-ai,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,netflix,disney,gfw':
       - https://dns.google/dns-query#disable-ipv6=true
       - https://cloudflare-dns.com/dns-query#disable-ipv6=true
   nameserver:
@@ -141,7 +141,10 @@ rules:
   # 广告拒绝
   - RULE-SET,ads-AWAvenue,REJECT
   - RULE-SET,category-ads,REJECT
+  # 自定义规则
   - RULE-SET,reject,REJECT
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,proxy,负载均衡
   # 分流规则
   - RULE-SET,category-ai,负载均衡
   - RULE-SET,cloudflare,负载均衡
@@ -162,8 +165,6 @@ rules:
   - RULE-SET,netflix_ip,负载均衡,no-resolve
   - RULE-SET,disney,负载均衡
   - RULE-SET,gfw,负载均衡
-  - RULE-SET,proxy,负载均衡
-  - RULE-SET,direct,DIRECT
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
   - RULE-SET,microsoft,DIRECT
