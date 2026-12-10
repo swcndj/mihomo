@@ -39,7 +39,7 @@ dns:
     - https://doh.pub/dns-query
   nameserver-policy:
     'rule-set:ads-AWAvenue,category-ads,reject': rcode://success
-    'rule-set:proxy,category-ai,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,netflix,disney,gfw':
+    'rule-set:proxy,category-ai,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,gfw':
       - https://dns.google/dns-query#disable-ipv6=true
       - https://cloudflare-dns.com/dns-query#disable-ipv6=true
   nameserver:
@@ -111,7 +111,6 @@ rule-providers:
   cn: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs", path: ./rules/cn.mrs, interval: 86400, behavior: domain, format: mrs}
   cn_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs", path: ./rules/cn_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
   direct: {type: http, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.yaml", path: ./rules/direct.yaml, interval: 86400, behavior: domain}
-  disney: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs", path: ./rules/disney.mrs, interval: 86400, behavior: domain, format: mrs}
   gfw: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs", path: ./rules/gfw.mrs, interval: 86400, behavior: domain, format: mrs}
   github: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs", path: ./rules/github.mrs, interval: 86400, behavior: domain, format: mrs}
   gemini: {type: http, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/Gemini_domain.mrs", path: ./rules/gemini.mrs, interval: 86400, behavior: domain, format: mrs}
@@ -120,8 +119,6 @@ rule-providers:
   meta: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs", path: ./rules/meta.mrs, interval: 86400, behavior: domain, format: mrs}
   facebook_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs", path: ./rules/facebook_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
   microsoft: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs", path: ./rules/microsoft.mrs, interval: 86400, behavior: domain, format: mrs}
-  netflix: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs", path: ./rules/netflix.mrs, interval: 86400, behavior: domain, format: mrs}
-  netflix_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs", path: ./rules/netflix_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
   private: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs", path: ./rules/private.mrs, interval: 86400, behavior: domain, format: mrs}
   private_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs", path: ./rules/private_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
   proxy: {type: http, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml", path: ./rules/proxy.yaml, interval: 86400, behavior: domain}
@@ -161,9 +158,6 @@ rules:
   - RULE-SET,telegram_ip,负载均衡,no-resolve
   - RULE-SET,tiktok,负载均衡
   - RULE-SET,spotify,负载均衡
-  - RULE-SET,netflix,负载均衡
-  - RULE-SET,netflix_ip,负载均衡,no-resolve
-  - RULE-SET,disney,负载均衡
   - RULE-SET,gfw,负载均衡
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
