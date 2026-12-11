@@ -91,37 +91,40 @@ proxy-groups:
   - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[2589]\s'}
   - {name: 负载均衡, type: load-balance, strategy: sticky-sessions, proxies: [优选1, 优选2, 优选3]}
 # ======================================== 规则订阅 ========================================
+DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
+DomainYaml: &DomainYaml {type: http, interval: 86400, behavior: domain, format: yaml}
+IpcidrMrs: &IpcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
+ClassicalYaml: &ClassicalYaml {type: http, interval: 86400, behavior: classical, format: yaml}
 rule-providers:
-  ads-AWAvenue: {type: http, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs", path: ./rules/ads-AWAvenue.mrs, interval: 86400, behavior: domain, format: mrs}
-  ads-MetaCubeX: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs", path: ./rules/ads-MetaCubeX.mrs, interval: 86400, behavior: domain, format: mrs}
-  ai-MetaCubeX: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs", path: ./rules/ai-MetaCubeX.mrs, interval: 86400, behavior: domain, format: mrs}
-  ai-VPSDance: {type: http, url: "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/global.yaml", path: ./rules/ai-VPSDance.yaml, interval: 86400, behavior: classical}
-  apple: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs", path: ./rules/apple.mrs, interval: 86400, behavior: domain, format: mrs}
-  bitwarden: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs", path: ./rules/bitwarden.mrs, interval: 86400, behavior: domain, format: mrs}
-  cloudflare: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs", path: ./rules/cloudflare.mrs, interval: 86400, behavior: domain, format: mrs}
-  cloudflare_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs", path: ./rules/cloudflare_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  cn: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs", path: ./rules/cn.mrs, interval: 86400, behavior: domain, format: mrs}
-  cn_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs", path: ./rules/cn_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  direct: {type: http, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.yaml", path: ./rules/direct.yaml, interval: 86400, behavior: domain}
-  gfw: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs", path: ./rules/gfw.mrs, interval: 86400, behavior: domain, format: mrs}
-  github: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs", path: ./rules/github.mrs, interval: 86400, behavior: domain, format: mrs}
-  gemini: {type: http, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/Gemini_domain.mrs", path: ./rules/gemini.mrs, interval: 86400, behavior: domain, format: mrs}
-  google: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs", path: ./rules/google.mrs, interval: 86400, behavior: domain, format: mrs}
-  google_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs", path: ./rules/google_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  meta: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs", path: ./rules/meta.mrs, interval: 86400, behavior: domain, format: mrs}
-  facebook_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs", path: ./rules/facebook_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  microsoft: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs", path: ./rules/microsoft.mrs, interval: 86400, behavior: domain, format: mrs}
-  private: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs", path: ./rules/private.mrs, interval: 86400, behavior: domain, format: mrs}
-  private_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs", path: ./rules/private_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  proxy: {type: http, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml", path: ./rules/proxy.yaml, interval: 86400, behavior: domain}
-  reject: {type: http, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/reject.yaml", path: ./rules/reject.yaml, interval: 86400, behavior: domain}
-  spotify: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs", path: ./rules/spotify.mrs, interval: 86400, behavior: domain, format: mrs}
-  telegram: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs", path: ./rules/telegram.mrs, interval: 86400, behavior: domain, format: mrs}
-  telegram_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs", path: ./rules/telegram_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  tiktok: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs", path: ./rules/tiktok.mrs, interval: 86400, behavior: domain, format: mrs}
-  x: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs", path: ./rules/x.mrs, interval: 86400, behavior: domain, format: mrs}
-  twitter_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs", path: ./rules/twitter_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
-  youtube: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs", path: ./rules/youtube.mrs, interval: 86400, behavior: domain, format: mrs}
+  ads-AWAvenue:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
+  ads-MetaCubeX:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"}
+  ai-MetaCubeX:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"}
+  ai-VPSDance:     {<<: *ClassicalYaml, url: "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/global.yaml"}
+  apple:           {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"}
+  bitwarden:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs"}
+  cloudflare:      {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs"}
+  cloudflare_ip:   {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs"}
+  cn:              {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
+  cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
+  direct:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.yaml"}
+  gfw:             {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"}
+  github:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
+  google:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
+  google_ip:       {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"}
+  meta:            {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"}
+  facebook_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs"}
+  microsoft:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
+  private:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
+  private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
+  proxy:           {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml"}
+  reject:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/reject.yaml"}
+  spotify:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs"}
+  telegram:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
+  telegram_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
+  tiktok:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"}
+  x:               {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs"}
+  twitter_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs"}
+  youtube:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
 # ======================================== 路由规则 ========================================
 rules:
   # 内网直连
