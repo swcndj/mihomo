@@ -38,8 +38,8 @@ dns:
     - https://223.5.5.5/dns-query#h3=true
     - https://doh.pub/dns-query
   nameserver-policy:
-    'rule-set:ads-AWAvenue,category-ads,reject': rcode://success
-    'rule-set:proxy,category-ai,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,gfw':
+    'rule-set:ads-AWAvenue,ads-MetaCubeX,reject': rcode://success
+    'rule-set:proxy,ai-VPSDance,cloudflare,github,youtube,google,x,meta,telegram,tiktok,spotify,gfw':
       - https://dns.google/dns-query#disable-ipv6=true
       - https://cloudflare-dns.com/dns-query#disable-ipv6=true
   nameserver:
@@ -102,10 +102,11 @@ proxy-groups:
 # ======================================== 规则订阅 ========================================
 rule-providers:
   ads-AWAvenue: {type: http, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs", path: ./rules/ads-AWAvenue.mrs, interval: 86400, behavior: domain, format: mrs}
+  ads-MetaCubeX: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs", path: ./rules/ads-MetaCubeX.mrs, interval: 86400, behavior: domain, format: mrs}
+  ai-MetaCubeX: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs", path: ./rules/ai-MetaCubeX.mrs, interval: 86400, behavior: domain, format: mrs}
+  ai-VPSDance: {type: http, url: "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/global.yaml", path: ./rules/ai-VPSDance.yaml, interval: 86400, behavior: classical}
   apple: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs", path: ./rules/apple.mrs, interval: 86400, behavior: domain, format: mrs}
   bitwarden: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs", path: ./rules/bitwarden.mrs, interval: 86400, behavior: domain, format: mrs}
-  category-ads: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs", path: ./rules/category-ads.mrs, interval: 86400, behavior: domain, format: mrs}
-  category-ai: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs", path: ./rules/category-ai.mrs, interval: 86400, behavior: domain, format: mrs}
   cloudflare: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs", path: ./rules/cloudflare.mrs, interval: 86400, behavior: domain, format: mrs}
   cloudflare_ip: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs", path: ./rules/cloudflare_ip.mrs, interval: 86400, behavior: ipcidr, format: mrs}
   cn: {type: http, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs", path: ./rules/cn.mrs, interval: 86400, behavior: domain, format: mrs}
@@ -137,13 +138,13 @@ rules:
   - RULE-SET,private_ip,DIRECT,no-resolve
   # 广告拒绝
   - RULE-SET,ads-AWAvenue,REJECT
-  - RULE-SET,category-ads,REJECT
+  - RULE-SET,ads-MetaCubeX,REJECT
   # 自定义规则
   - RULE-SET,reject,REJECT
   - RULE-SET,direct,DIRECT
   - RULE-SET,proxy,负载均衡
   # 分流规则
-  - RULE-SET,category-ai,负载均衡
+  - RULE-SET,ai-VPSDance,负载均衡
   - RULE-SET,cloudflare,负载均衡
   - RULE-SET,cloudflare_ip,负载均衡,no-resolve
   - RULE-SET,github,负载均衡
