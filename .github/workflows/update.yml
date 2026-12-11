@@ -19,10 +19,6 @@ jobs:
           node-version: 24
       - name: Install deps
         run: npm install yaml node-fetch
-      - name: Update subscription URL
-        run: |
-          TODAY=$(date +'%Y%m%d')
-          sed -i "s|https://raw.githubusercontent.com/free-nodes/clashfree/main/sub.yml|https://raw.githubusercontent.com/free-nodes/clashfree/main/clash${TODAY}.yml|g" nodes/subs.json
       - name: Run merge script
         run: node nodes/merge.js
       - name: Commit & Push
