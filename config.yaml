@@ -73,28 +73,27 @@ tun:
   auto-route: true
   auto-redirect: true
   auto-detect-interface: true
-# ======================================== 代理集合 ========================================
+# ======================================== 代理 ========================================
+# ---------- 锚点 ----------
+ProviderHttp: &ProviderHttp {type: http, interval: 86400, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300}}
+UrlTest: &UrlTest {type: url-test, tolerance: 30}
+LoadBalance: &LoadBalance {type: load-balance, strategy: sticky-sessions}
+# ---------- 代理集合 ----------
 proxy-providers:
-  nodes_http:
-    type: http
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"
-    interval: 10800
-    path: ./providers/nodes_http.yaml
-    health-check:
-      enable: true
-      url: https://www.gstatic.com/generate_204
-      interval: 300
-# ======================================== 代理组 ========================================
+  nodes_http: {<<: *ProviderHttp, url: "https://gh-proxy.com/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"}
+# ---------- 代理组 ----------
 proxy-groups:
-  - {name: 优选1, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[036]\s'}
-  - {name: 优选2, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[147]\s'}
-  - {name: 优选3, type: url-test, tolerance: 50, use: [nodes_http], filter: '^\d*[2589]\s'}
-  - {name: 负载均衡, type: load-balance, strategy: sticky-sessions, proxies: [优选1, 优选2, 优选3]}
-# ======================================== 规则订阅 ========================================
+  - {name: 优选1, <<: *UrlTest, use: [nodes_http], filter: '^\d*[036]\s'}
+  - {name: 优选2, <<: *UrlTest, use: [nodes_http], filter: '^\d*[147]\s'}
+  - {name: 优选3, <<: *UrlTest, use: [nodes_http], filter: '^\d*[2589]\s'}
+  - {name: 负载均衡, <<: *LoadBalance, proxies: [优选1, 优选2, 优选3]}
+# ======================================== 规则 ========================================
+# ---------- 锚点 ----------
 DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
 DomainYaml: &DomainYaml {type: http, interval: 86400, behavior: domain, format: yaml}
 IpcidrMrs: &IpcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
 ClassicalYaml: &ClassicalYaml {type: http, interval: 86400, behavior: classical, format: yaml}
+# ---------- 规则订阅 ----------
 rule-providers:
   ads-AWAvenue:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
   ads-MetaCubeX:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"}
@@ -125,7 +124,7 @@ rule-providers:
   x:               {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs"}
   twitter_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs"}
   youtube:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
-# ======================================== 路由规则 ========================================
+# ---------- 规则路由 ----------
 rules:
   # 内网直连
   - RULE-SET,private,DIRECT
