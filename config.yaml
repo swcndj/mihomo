@@ -83,10 +83,12 @@ proxy-providers:
   nodes_http: {<<: *ProviderHttp, url: "https://github.chenc.dev/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"}
 # ---------- 代理组 ----------
 proxy-groups:
-  - {name: 优选1, <<: *UrlTest, use: [nodes_http], filter: '^\d*[036]\s'}
-  - {name: 优选2, <<: *UrlTest, use: [nodes_http], filter: '^\d*[147]\s'}
-  - {name: 优选3, <<: *UrlTest, use: [nodes_http], filter: '^\d*[2589]\s'}
-  - {name: 负载均衡, <<: *LoadBalance, proxies: [优选1, 优选2, 优选3]}
+  - {name: 优选1, <<: *UrlTest, use: [nodes_http], filter: '^\d*[05]\s'}
+  - {name: 优选2, <<: *UrlTest, use: [nodes_http], filter: '^\d*[16]\s'}
+  - {name: 优选3, <<: *UrlTest, use: [nodes_http], filter: '^\d*[27]\s'}
+  - {name: 优选4, <<: *UrlTest, use: [nodes_http], filter: '^\d*[38]\s'}
+  - {name: 优选5, <<: *UrlTest, use: [nodes_http], filter: '^\d*[49]\s'}
+  - {name: 负载均衡, <<: *LoadBalance, proxies: [优选1, 优选2, 优选3, 优选4, 优选5]}
 # ======================================== 规则 ========================================
 # ---------- 锚点 ----------
 DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
