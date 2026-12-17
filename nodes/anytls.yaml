@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 4972 TW
+    name: 5333 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4973 HK
+    name: 5334 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -20,7 +20,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 4974 TW
+    name: 5335 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -29,7 +29,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4975 HK
+    name: 5336 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -38,7 +38,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 4976 TW
+    name: 5337 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -49,7 +49,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 4977 TW
+    name: 5338 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -58,7 +58,7 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: false
-  - name: 5087 TW
+  - name: 5443 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -66,7 +66,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 5089 HK
+  - name: 5445 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -75,35 +75,43 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 5451 TW
+  - name: 5818 HK
+    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+    port: 55014
+    server: h1.woyaosongwaimai.top
+    skip-cert-verify: true
+    sni: atlkr1.jueduibupao.top
+    type: anytls
+    x-toolall-mihomo: true
+  - name: 5819 HK
+    type: anytls
+    server: h1.woyaosongwaimai.top
+    port: 55001
+    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+    udp: true
+    skip-cert-verify: true
+  - name: 5820 HK
+    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+    port: 55008
+    server: h1.woyaosongwaimai.top
+    skip-cert-verify: true
+    sni: atlus2.jueduibupao.top
+    type: anytls
+  - name: 5822 TW
     password: 3dffebd8-311a-4838-8e9b-55f887a044d8
     port: 35404
     server: see.dongliyun.click
     skip-cert-verify: true
     type: anytls
     udp: true
-  - name: 5452 TW
+  - name: 5823 TW
     password: 2d4cc9df-494c-4d12-9d14-0bacf9829aba
     port: 12344
     server: see.dongliyun.click
     skip-cert-verify: true
     type: anytls
     udp: true
-  - name: 5453 TW
-    password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-    port: 26558
-    server: see.dongliyun.click
-    skip-cert-verify: true
-    type: anytls
-    udp: true
-  - name: 5454 TW
-    server: see.dongliyun.click
-    port: 65304
-    type: anytls
-    password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-    udp: true
-    skip-cert-verify: true
-  - name: 5456 KR
+  - name: 5831 KR
     password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
     port: 49999
     server: jpaws.5560721.xyz
@@ -111,7 +119,7 @@ proxies:
     sni: hkan.5560721.xyz
     type: anytls
     udp: true
-  - name: 5457 KR
+  - name: 5832 KR
     password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
     port: 60000
     server: jpaws.5560721.xyz
@@ -119,7 +127,7 @@ proxies:
     sni: jpan.5560721.xyz
     type: anytls
     udp: true
-  - name: 5458 KR
+  - name: 5833 KR
     password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
     port: 20000
     server: jpaws.5560721.xyz
@@ -127,7 +135,7 @@ proxies:
     sni: mlaws.5560721.xyz
     type: anytls
     udp: true
-  - name: 5459 KR
+  - name: 5834 KR
     password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
     port: 49994
     server: jpaws.5560721.xyz
@@ -135,24 +143,3 @@ proxies:
     sni: usan.5560721.xyz
     type: anytls
     udp: true
-  - name: 5460 HK
-    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-    port: 55014
-    server: h1.woyaosongwaimai.top
-    skip-cert-verify: true
-    sni: atlkr1.jueduibupao.top
-    type: anytls
-  - name: 5461 HK
-    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-    port: 55008
-    server: h1.woyaosongwaimai.top
-    skip-cert-verify: true
-    sni: atlus2.jueduibupao.top
-    type: anytls
-  - name: 5462 HK
-    type: anytls
-    server: h1.woyaosongwaimai.top
-    port: 55010
-    password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-    udp: true
-    sni: atluk.jueduibupao.top
