@@ -80,7 +80,7 @@ UrlTest: &UrlTest {type: url-test, tolerance: 30}
 LoadBalance: &LoadBalance {type: load-balance, strategy: sticky-sessions}
 # ---------- 代理集合 ----------
 proxy-providers:
-  nodes_http: {<<: *ProviderHttp, url: "https://github.chenc.dev/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"}
+  nodes_http: {<<: *ProviderHttp, url: "https://gh-proxy.org/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"}
 # ---------- 代理组 ----------
 proxy-groups:
   - {name: 优选1, <<: *UrlTest, use: [nodes_http], filter: '^\d*[05]\s'}
@@ -109,7 +109,7 @@ rule-providers:
   cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
   direct:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.yaml"}
   gfw:             {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"}
-  github:          {<<: *DomainMrs, url: "https://github.chenc.dev/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
+  github:          {<<: *DomainMrs, url: "https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
   google:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
   google_ip:       {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"}
   meta:            {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"}
