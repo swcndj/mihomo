@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 5385 TW
+    name: 5805 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 5386 HK
+    name: 5806 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -20,7 +20,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 5387 TW
+    name: 5807 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -29,7 +29,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 5388 HK
+    name: 5808 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -38,7 +38,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 5389 TW
+    name: 5809 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -49,7 +49,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 5390 TW
+    name: 5810 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -58,7 +58,7 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: false
-  - name: 5499 TW
+  - name: 5918 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -66,7 +66,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 5501 HK
+  - name: 5920 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -75,7 +75,7 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 5868 HK
+  - name: 6281 HK
     password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
     port: 55014
     server: h1.woyaosongwaimai.top
@@ -83,3 +83,12 @@ proxies:
     sni: atlkr1.jueduibupao.top
     type: anytls
     x-toolall-mihomo: true
+  - name: 6284 SG
+    type: anytls
+    server: vv.woyaosongwaimai.top
+    port: 55005
+    password: 1366755a-391c-4625-a12b-4237a6e5a5a2
+    udp: true
+    sni: tw2.jueduibupao.top
+    skip-cert-verify: true
+    client-fingerprint: chrome
