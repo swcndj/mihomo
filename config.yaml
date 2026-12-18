@@ -60,9 +60,7 @@ sniffer:
       ports: [443, 8443]
   skip-domain:
     - "Mijia Cloud"
-    - "dlg.io.mi.com"
     - "+.push.apple.com"
-    - "time.apple.com"
 # ======================================== Tun模式 ========================================
 tun:
   enable: false
