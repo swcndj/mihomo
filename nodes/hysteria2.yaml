@@ -4,42 +4,42 @@ proxies:
     port: 8443
     server: 8.211.175.236
     skip-cert-verify: true
-    sni: off,jp,jp,jp
+    sni: bing.com,jp,jp
     type: hysteria2
   - name: 2 JP
-    password: 9df5fd4683520f3ca1b87bf140efd3e3
-    port: 443
-    server: 185.184.223.135
-    skip-cert-verify: true
-    sni: ""
-    type: hysteria2
-  - name: 3 JP
     password: oracle_hy2_pass_2026
     port: 8443
     server: 129.225.181.46
     skip-cert-verify: true
-    sni: bing.com,jp,jp
+    sni: off,jp,jp
+    type: hysteria2
+  - name: 3 TW
+    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+    port: 443
+    server: 103.115.109.49
+    skip-cert-verify: true
+    sni: https%25253a%25252f%25252ft.me%25252fwangcai2
     type: hysteria2
   - name: 4 KR
     password: 1671a252e2a97dc2bda4e515475931da
     port: 50160
     server: 132.226.226.189
     skip-cert-verify: true
-    sni: 132.226.226.189,kr,kr
+    sni: www.bing.com,kr,kr
     type: hysteria2
   - name: 5 HK
     password: H7mP2xY9kJ4nQ8wR5tF6vB3z
     port: 443
     server: 202.146.222.29
     skip-cert-verify: true
-    sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
+    sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c3%25b0%25c2%259f%25c2%2587
     type: hysteria2
   - name: 6 HK
     password: H7mP2xY9kJ4nQ8wR5tF6vB3z
     port: 443
     server: 202.146.222.89
     skip-cert-verify: true
-    sni: vk.com%22
+    sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
     type: hysteria2
   - name: 7 SG
     password: f87376e17da040ed04c9665ce8972930
@@ -48,49 +48,49 @@ proxies:
     skip-cert-verify: true
     sni: www.bing.com%2csg
     type: hysteria2
-  - name: 81 HK
-    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-    port: 443
-    server: 192.253.229.199
-    skip-cert-verify: true
-    sni: vpn-hk-004.fastervpn.world
-    type: hysteria2
-  - name: 232 TW
-    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-    port: 443
-    server: 103.115.109.49
-    skip-cert-verify: true
-    sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
-    type: hysteria2
-  - name: 409 JP
-    password: Qgzr9bt3Mk1I7JBPePZa1Q==
-    port: 16888
-    server: 8.209.253.145
-    skip-cert-verify: true
-    sni: 8.209.253.145
-    type: hysteria2
-  - name: 410 HK
-    password: b0917015b656b3dd2286b5633af0c5c1
-    port: 50160
-    server: 31.57.248.176
-    skip-cert-verify: true
-    sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
-    type: hysteria2
-  - name: 702 US
+  - name: 223 US
     password: 0b396097d052915ef304b40d2bda6a2d
     port: 8443
     server: 179.254.94.184
     skip-cert-verify: true
     tls: false
     type: hysteria2
-  - name: 1924 US
+  - name: 556 JP
+    password: Qgzr9bt3Mk1I7JBPePZa1Q==
+    port: 16888
+    server: 8.209.253.145
+    skip-cert-verify: true
+    sni: ""
+    type: hysteria2
+  - name: 557 TW
+    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+    port: 443
+    server: 160.187.100.109
+    skip-cert-verify: true
+    sni: off
+    type: hysteria2
+  - name: 558 TW
+    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+    port: 443
+    server: vpn-tw-002.fastervpn.world
+    skip-cert-verify: true
+    sni: 127.0.0.1
+    type: hysteria2
+  - name: 559 JP
+    password: 9df5fd4683520f3ca1b87bf140efd3e3
+    port: 443
+    server: 185.184.223.135
+    skip-cert-verify: true
+    sni: ""
+    type: hysteria2
+  - name: 2296 US
     type: hysteria2
     server: 155.248.209.237
     port: 33333
     password: bce6c821-200d-421f-bf3d-7159e5246ea0
     sni: hy2.123266.xyz
     skip-cert-verify: true
-  - name: 1925 US
+  - name: 2297 US
     type: hysteria2
     server: hy2.123266.xyz
     port: 33333
@@ -98,7 +98,7 @@ proxies:
     skip-cert-verify: true
     sni: hy2.123266.xyz
     tfo: false
-  - name: 1926 FR
+  - name: 2298 FR
     type: hysteria2
     server: 51.159.137.79
     port: 55809
@@ -107,21 +107,21 @@ proxies:
     skip-cert-verify: true
     obfs-password: t-me-V2RayyNGvpn
     fingerprint: 4d5c3200cd9a371684203fd8bfa29bba7e46777d4599cbc2130e78d9a7f197d2
-  - name: 1927 ES
+  - name: 2299 ES
     type: hysteria2
     server: 45.154.206.72
     port: 8443
     password: oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1
     sni: russiapower.accesscam.org
     skip-cert-verify: true
-  - name: 2197 GB
+  - name: 2578 GB
     type: hysteria2
     server: 151.247.219.191
     port: 8443
     password: 7_Bz834J98n238cNbx7cjLAw_Nux28c_kIO1Hq86Vr
     sni: hopp-queen.roxa.org
     skip-cert-verify: true
-  - name: 2198 DE
+  - name: 2579 DE
     type: hysteria2
     server: 91.107.152.188
     port: 31999
@@ -129,14 +129,14 @@ proxies:
     sni: www.amd.com
     skip-cert-verify: true
     obfs-password: t-me-V2RayyNGvpn
-  - name: 2199 PL
+  - name: 2580 PL
     type: hysteria2
     server: 81.27.102.215
     port: 8443
     password: Apt1923_N9x234gn_Nal5Nx3j_s
     sni: grape-power-pl.ddnsguru.com
     skip-cert-verify: true
-  - name: 2269 SG
+  - name: 2646 SG
     obfs: salamander
     obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
     password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
@@ -146,7 +146,7 @@ proxies:
     sni: www.cloudflare.com
     tls: false
     type: hysteria2
-  - name: 2270 US
+  - name: 2647 US
     password: qQe1z5kU8kN6SlKnDt9Ru3Qp
     port: 443
     server: 54.213.89.22
@@ -154,21 +154,21 @@ proxies:
     sni: vk.com
     tls: false
     type: hysteria2
-  - name: 2271 NL
+  - name: 2648 NL
     password: 04920673-035c-410d-94e4-5b1469d3fb6f
     port: 42848
     server: 171.22.183.158
     sni: 171.22.183.158
     tls: false
     type: hysteria2
-  - name: 2272 PL
+  - name: 2649 PL
     password: 04920673-035c-410d-94e4-5b1469d3fb6f
     port: 42848
     server: 91.211.27.231
     sni: 91.211.27.231
     tls: false
     type: hysteria2
-  - name: 2273 US
+  - name: 2650 US
     password: 2c366360-0333-4738-9423-6d5b378e3594
     port: 443
     server: 108.181.9.242
@@ -176,7 +176,7 @@ proxies:
     sni: iosapps.itunes.apple.com
     tls: false
     type: hysteria2
-  - name: 2274 FI
+  - name: 2651 FI
     obfs: salamander
     obfs-password: uw9b2qq5rx
     password: 6aab8efdf13945829ae3699c342be406
@@ -186,7 +186,7 @@ proxies:
     sni: fiproxy1.lockdwn.com
     tls: false
     type: hysteria2
-  - name: 2275 DE
+  - name: 2652 DE
     obfs: salamander
     obfs-password: ovhugc2itg9w5jyx
     password: 71rv8razg7dylovi
@@ -196,7 +196,7 @@ proxies:
     sni: dash.mahdighofran.xyz
     tls: false
     type: hysteria2
-  - name: 2276 NL
+  - name: 2653 NL
     obfs: salamander
     obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
     password: 74bec046f0004aa5bc280ecc4ab50465
@@ -206,7 +206,7 @@ proxies:
     sni: 216.73.157.142
     tls: false
     type: hysteria2
-  - name: 2277 US
+  - name: 2654 US
     password: AJ02ZEa6nTedX4HpVsdk
     port: 8444
     server: 176.122.142.220
@@ -214,7 +214,7 @@ proxies:
     sni: www.lovelive-anime.jp
     tls: false
     type: hysteria2
-  - name: 2278 JP
+  - name: 2655 JP
     password: FuxeHy2_2026Pass
     port: 443
     server: 38.207.136.9
@@ -222,7 +222,7 @@ proxies:
     sni: jp.fuxe-source.top
     tls: false
     type: hysteria2
-  - name: 2279 DE
+  - name: 2656 DE
     obfs: salamander
     obfs-password: KevinZakarian
     password: KevinZakarian
@@ -232,7 +232,7 @@ proxies:
     sni: 179.61.132.96
     tls: false
     type: hysteria2
-  - name: 2280 DE
+  - name: 2657 DE
     obfs: salamander
     obfs-password: Telegram@vpnjey
     password: Telegram
@@ -242,7 +242,7 @@ proxies:
     sni: de2.jey.cc.cd
     tls: false
     type: hysteria2
-  - name: 2281 DE
+  - name: 2658 DE
     obfs: salamander
     obfs-password: Telegram@vpnjey
     password: VPNJEy
@@ -252,7 +252,7 @@ proxies:
     sni: de2.jey.cc.cd
     tls: false
     type: hysteria2
-  - name: 2282 SE
+  - name: 2659 SE
     obfs: salamander
     obfs-password: da46afcd70aee39439c6bfdafa387235
     password: aa1277571258a76e3274aa6bb30e38aa
@@ -261,7 +261,7 @@ proxies:
     skip-cert-verify: false
     tls: false
     type: hysteria2
-  - name: 2283 DE
+  - name: 2660 DE
     obfs: salamander
     obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
     password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -271,7 +271,7 @@ proxies:
     sni: api.kermanshahi.org
     tls: false
     type: hysteria2
-  - name: 2285 DE
+  - name: 2662 DE
     obfs: salamander
     obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
     password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -281,7 +281,7 @@ proxies:
     sni: api.kermanshahi.org
     tls: false
     type: hysteria2
-  - name: 2286 DE
+  - name: 2663 DE
     password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
     port: 443
     server: 31.58.118.183
@@ -291,14 +291,14 @@ proxies:
     type: hysteria2
   - alpn:
       - h3
-    name: 2287 SG
+    name: 2664 SG
     password: ff7af332-575f-4078-b4cc-0c6945a90fa6
     port: 443
     server: 66.90.116.144
     sni: app.streamru30.net
     tls: false
     type: hysteria2
-  - name: 2288 NL
+  - name: 2665 NL
     obfs: salamander
     obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
     password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
@@ -309,14 +309,14 @@ proxies:
     tls: false
     type: hysteria2
   - auth: 41edb44c8e
-    name: 2357 RU
+    name: 2706 RU
     password: 41edb44c8e
     port: 11592
     server: 103.88.243.142
     skip-cert-verify: true
     sni: srv-17e124.21freedom.net
     type: hysteria2
-  - name: 2381 HK
+  - name: 2727 HK
     type: hysteria2
     server: 202.146.222.174
     port: 443
@@ -324,7 +324,7 @@ proxies:
     skip-cert-verify: true
     sni: https://t.me/WangCai2🇨🇳
     tfo: false
-  - name: 2455 JP
+  - name: 2801 JP
     type: hysteria2
     server: 13.231.108.76
     port: 443
@@ -332,7 +332,7 @@ proxies:
     skip-cert-verify: true
     sni: https://t.me/WangCai2🇨🇳
     tfo: false
-  - name: 2481 US
+  - name: 2827 US
     type: hysteria2
     server: 185.106.96.231
     port: 443
@@ -340,7 +340,7 @@ proxies:
     skip-cert-verify: false
     sni: s559.ccgfw.top
     tfo: false
-  - name: 2483 US
+  - name: 2829 US
     type: hysteria2
     server: 157.230.222.46
     port: 8443
@@ -348,7 +348,7 @@ proxies:
     skip-cert-verify: false
     sni: wuhantravel.duckdns.org
     tfo: false
-  - name: 2484 US
+  - name: 2830 US
     type: hysteria2
     server: wuhantravel.duckdns.org
     port: 8443
@@ -357,7 +357,7 @@ proxies:
     password: MySecurePassword123
     sni: wuhantravel.duckdns.org
     udp: true
-  - name: 2485 NL
+  - name: 2831 NL
     type: hysteria2
     server: 198.105.112.118
     port: 443
@@ -367,7 +367,7 @@ proxies:
     skip-cert-verify: false
     sni: nl.esimpson.org
     tfo: false
-  - name: 2486 NL
+  - name: 2832 NL
     type: hysteria2
     server: 103.251.167.168
     port: 443
@@ -377,7 +377,7 @@ proxies:
     skip-cert-verify: false
     sni: gettestin.xxee.ru
     tfo: false
-  - name: 2487 DE
+  - name: 2833 DE
     type: hysteria2
     server: 193.222.99.51
     port: 443
@@ -385,28 +385,28 @@ proxies:
     skip-cert-verify: false
     sni: argg1.auragg.org
     tfo: false
-  - name: 2488 DE
+  - name: 2834 DE
     type: hysteria2
     server: 3.66.236.81
     port: 443
     password: qQe1z5kU8kN6SlKnDt9Ru3Qp
     skip-cert-verify: true
     tfo: false
-  - name: 2489 DE
+  - name: 2835 DE
     type: hysteria2
     server: 3.79.47.137
     port: 443
     password: qQe1z5kU8kN6SlKnDt9Ru3Qp
     skip-cert-verify: true
     tfo: false
-  - name: 2490 DE
+  - name: 2836 DE
     type: hysteria2
     server: 3.123.41.86
     port: 443
     password: qQe1z5kU8kN6SlKnDt9Ru3Qp
     skip-cert-verify: true
     tfo: false
-  - name: 2491 FI
+  - name: 2837 FI
     type: hysteria2
     server: 65.109.177.191
     port: 443
@@ -416,7 +416,7 @@ proxies:
     skip-cert-verify: true
     sni: www.oracle.com
     tfo: false
-  - name: 2492 SG
+  - name: 2838 SG
     type: hysteria2
     server: 54.254.116.49
     port: 443
@@ -424,7 +424,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2493 SG
+  - name: 2839 SG
     type: hysteria2
     server: 52.77.209.136
     port: 443
@@ -432,7 +432,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2494 SG
+  - name: 2840 SG
     type: hysteria2
     server: 54.254.241.184
     port: 443
@@ -440,7 +440,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2495 SG
+  - name: 2841 SG
     type: hysteria2
     server: 13.229.106.122
     port: 443
@@ -448,7 +448,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2496 SG
+  - name: 2842 SG
     type: hysteria2
     server: 13.212.61.62
     port: 443
@@ -456,7 +456,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2497 SG
+  - name: 2843 SG
     type: hysteria2
     server: 13.250.63.183
     port: 443
@@ -464,7 +464,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2498 SG
+  - name: 2844 SG
     type: hysteria2
     server: 13.228.23.253
     port: 443
@@ -472,7 +472,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2499 SG
+  - name: 2845 SG
     type: hysteria2
     server: 13.212.245.111
     port: 443
@@ -480,7 +480,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2500 RU
+  - name: 2846 RU
     type: hysteria2
     server: 161.104.88.46
     port: 443
@@ -488,7 +488,7 @@ proxies:
     skip-cert-verify: true
     sni: k71530.w-mebel.pro
     tfo: false
-  - name: 2501 SG
+  - name: 2847 SG
     type: hysteria2
     server: 54.251.212.188
     port: 443
@@ -496,7 +496,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2502 SG
+  - name: 2848 SG
     type: hysteria2
     server: 47.128.145.209
     port: 443
@@ -504,7 +504,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2503 SG
+  - name: 2849 SG
     type: hysteria2
     server: 13.229.110.73
     port: 443
@@ -512,7 +512,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2504 SG
+  - name: 2850 SG
     type: hysteria2
     server: 47.129.0.40
     port: 443
@@ -520,7 +520,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2505 SG
+  - name: 2851 SG
     type: hysteria2
     server: 13.213.12.36
     port: 443
@@ -528,7 +528,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2506 SG
+  - name: 2852 SG
     type: hysteria2
     server: 13.212.83.43
     port: 443
@@ -536,7 +536,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2507 SG
+  - name: 2853 SG
     type: hysteria2
     server: 47.129.163.76
     port: 443
@@ -544,7 +544,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2508 SG
+  - name: 2854 SG
     type: hysteria2
     server: 54.255.180.226
     port: 443
@@ -552,7 +552,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2509 SG
+  - name: 2855 SG
     type: hysteria2
     server: 13.212.110.106
     port: 443
@@ -560,7 +560,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2510 SG
+  - name: 2856 SG
     type: hysteria2
     server: 13.213.19.29
     port: 443
@@ -568,7 +568,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2511 SG
+  - name: 2857 SG
     type: hysteria2
     server: 13.229.54.181
     port: 443
@@ -576,7 +576,7 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 2512 SG
+  - name: 2858 SG
     type: hysteria2
     server: 13.250.29.150
     port: 443
@@ -584,33 +584,14 @@ proxies:
     skip-cert-verify: true
     sni: vpn-sg-001.fastervpn.world
     tfo: false
-  - name: 5689 RU
-    obfs: salamander
-    obfs-password: 03746726cde807abcdd8a9ec7865afab
-    password: 1028c3c4285a.ba256f2ad3bf32bb
-    port: 500
-    server: 201.24.112.77
-    skip-cert-verify: false
-    sni: hy2.milyvpn.com
-    tls: false
-    type: hysteria2
-  - type: hysteria2
-    name: 5736 SG
-    server: 52.77.222.153
-    port: 10000
-    password: LT6U9Fzh3yQQNslcVrAcDtnz
-    udp: true
-    servername: sg-transit-1.nebulacloud.win
-    sni: sg-transit-1.nebulacloud.win
-    skip-cert-verify: false
-  - name: 5785 TW
-    password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-    port: 443
-    server: vpn-tw-002.fastervpn.world
+  - name: 5993 SG
+    password: dca14e9f-0501-4b65-b740-b801c09fd80c
+    port: 16435
+    server: zaobasg.890718.xyz
     skip-cert-verify: true
-    sni: vk.com
+    sni: zaobasg.890718.xyz%2csg
     type: hysteria2
-  - name: 5949 NL
+  - name: 6131 NL
     type: hysteria2
     server: nrealistic.nn-foto.ru
     port: 1935
@@ -618,7 +599,7 @@ proxies:
     sni: nrealistic.nn-foto.ru
     skip-cert-verify: true
     obfs-password: lhfl2z9mjngb7csh
-  - name: 5965 FI
+  - name: 6147 FI
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52021
@@ -626,7 +607,7 @@ proxies:
     sni: assets.gateway-stream.com
     skip-cert-verify: true
     obfs-password: mtg2vchyir6la3et
-  - name: 5966 FI
+  - name: 6148 FI
     type: hysteria2
     server: assets.gateway-stream.com
     port: 52002
@@ -634,7 +615,7 @@ proxies:
     sni: assets.gateway-stream.com
     skip-cert-verify: true
     obfs-password: ielzukpwth087afx
-  - name: 5967 DE
+  - name: 6153 DE
     obfs: salamander
     obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
     password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -644,19 +625,7 @@ proxies:
     sni: hhhhh.apruxdomain.lol
     tls: false
     type: hysteria2
-  - alpn:
-      - h3
-    name: 5968 US
-    obfs: salamander
-    obfs-password: jf1hn2edhv06cp6p
-    password: StableInternet
-    port: 37842
-    server: us-super.accuratenetworkchecker.ir
-    skip-cert-verify: false
-    sni: us.accuratenetworkchecker.ir
-    tls: false
-    type: hysteria2
-  - name: 5969 AU
+  - name: 6154 AU
     password: ZdckBHkteo9SFxcbcz7dVPw1
     port: 34433
     server: sync.lvregina.top
@@ -664,20 +633,20 @@ proxies:
     sni: sync.lvregina.top
     tls: false
     type: hysteria2
-  - name: 5970 DE
+  - name: 6155 DE
     password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
     port: 443
     server: dc1.evilnet.lat
     tls: false
     type: hysteria2
-  - name: 5971 SE
+  - name: 6156 SE
     password: d4ca9415f0eac7897472e1e5b86d2e96
     port: 443
     server: promo.betust.net
     skip-cert-verify: true
     tls: false
     type: hysteria2
-  - name: 5993 RO
+  - name: 6174 RO
     type: hysteria2
     server: hy2-new.aspidnet.xyz
     port: 443
@@ -688,24 +657,10 @@ proxies:
     sni: hy2-new.aspidnet.xyz
     tfo: false
   - type: hysteria2
-    name: 6242 US
+    name: 6419 US
     server: starlink-ft.251313.xyz
     port: 443
     password: https://xship.2fa.cat
     sni: www.cloudflare.com
     skip-cert-verify: true
     tfo: false
-  - alpn:
-      - h2
-      - http/1.1
-      - h3
-    client-fingerprint: chrome
-    name: 6267 US
-    obfs: salamander
-    obfs-password: uc2o7jf2x4v7ftp7
-    password: nugyyys07r3jmobg
-    port: 49279
-    server: dehs5rob.easyiran.org
-    sni: dehs5rob.easyiran.org
-    tls: false
-    type: hysteria2
