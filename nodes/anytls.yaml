@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 6372 HK
+    name: 6317 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 6373 TW
+    name: 6318 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -20,7 +20,7 @@ proxies:
     sni: images.ctfassets.net
     skip-cert-verify: false
   - type: anytls
-    name: 6374 HK
+    name: 6319 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -30,7 +30,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: false
   - type: anytls
-    name: 6388 TW
+    name: 6330 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -41,7 +41,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6389 TW
+    name: 6331 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -50,7 +50,7 @@ proxies:
     servername: docs.microsoft.com
     sni: docs.microsoft.com
     skip-cert-verify: false
-  - name: 6441 TW
+  - name: 6387 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -58,7 +58,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 6442 TW
+  - name: 6388 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     type: anytls
@@ -67,7 +67,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 6444 HK
+  - name: 6390 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -76,31 +76,7 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 6538 JP
-    password: 66a215f0-173b-4d85-9951-fad8140f3c5c
-    port: 55530
-    server: dnsjp.85s.me
-    skip-cert-verify: true
-    type: anytls
-    udp: true
-  - alpn:
-      - h2
-      - http/1.1
-    name: 6794 TW
-    password: 06def026-5c0e-4161-b983-54c1d700964b
-    port: 27456
-    server: taiji.lol
-    skip-cert-verify: true
-    type: anytls
-    udp: true
-  - name: 6795 TW
-    password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
-    port: 12344
-    server: see.dongliyun.click
-    skip-cert-verify: true
-    type: anytls
-    udp: true
-  - name: 6816 HK
+  - name: 6770 HK
     password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
     port: 55014
     server: h1.woyaosongwaimai.top
@@ -108,3 +84,47 @@ proxies:
     sni: atlkr1.jueduibupao.top
     type: anytls
     x-toolall-mihomo: true
+  - name: 6772 TW
+    server: taiji.lol
+    port: 11987
+    type: anytls
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    udp: true
+    skip-cert-verify: true
+    alpn:
+      - h2
+      - http/1.1
+  - name: 6773 TW
+    server: taiji.lol
+    port: 51299
+    type: anytls
+    password: 06def026-5c0e-4161-b983-54c1d700964b
+    udp: true
+    skip-cert-verify: true
+    alpn:
+      - h2
+      - http/1.1
+  - alpn:
+      - h2
+      - http/1.1
+    name: 6774 TW
+    password: 06def026-5c0e-4161-b983-54c1d700964b
+    port: 27456
+    server: taiji.lol
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - name: 6775 TW
+    password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
+    port: 12344
+    server: see.dongliyun.click
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - name: 6780 JP
+    password: 66a215f0-173b-4d85-9951-fad8140f3c5c
+    port: 55530
+    server: dnsjp.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
