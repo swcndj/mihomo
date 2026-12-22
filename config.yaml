@@ -39,7 +39,7 @@ dns:
     - https://doh.pub/dns-query
   nameserver-policy:
     'rule-set:ads-AWAvenue,ads-MetaCubeX,reject': rcode://success
-    'rule-set:private,direct,apple,bitwarden,microsoft,cn':
+    'rule-set:private,direct,apple,bitwarden,microsoft,nintendo,cn':
       - https://223.5.5.5/dns-query#h3=true
       - https://doh.pub/dns-query
   nameserver:
@@ -113,6 +113,7 @@ rule-providers:
   meta:            {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"}
   facebook_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs"}
   microsoft:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
+  nintendo:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs"}
   private:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
   private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
   proxy:           {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml"}
@@ -156,6 +157,7 @@ rules:
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
   - RULE-SET,microsoft,DIRECT
+  - RULE-SET,nintendo,DIRECT
   - RULE-SET,cn,DIRECT
   - RULE-SET,cn_ip,DIRECT,no-resolve
   # 全局兜底
