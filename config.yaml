@@ -39,7 +39,7 @@ dns:
     - https://doh.pub/dns-query
   nameserver-policy:
     'rule-set:ads-AWAvenue,ads-MetaCubeX,reject': rcode://success
-    'rule-set:private,direct,apple,bitwarden,microsoft,nintendo,cn':
+    'rule-set:private,direct,cloudflare@cn,microsoft@cn,apple,bitwarden,nintendo,cn':
       - https://223.5.5.5/dns-query#h3=true
       - https://doh.pub/dns-query
   nameserver:
@@ -102,6 +102,7 @@ rule-providers:
   apple:           {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"}
   bitwarden:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs"}
   cloudflare:      {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs"}
+  cloudflare@cn:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare@cn.mrs"}
   cloudflare_ip:   {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs"}
   cn:              {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
   cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
@@ -113,6 +114,7 @@ rule-providers:
   meta:            {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"}
   facebook_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs"}
   microsoft:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
+  microsoft@cn:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs"}
   nintendo:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs"}
   private:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
   private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
@@ -139,9 +141,12 @@ rules:
   - RULE-SET,proxy,负载均衡
   # 分流规则
   - RULE-SET,ai-VPSDance,负载均衡
+  - RULE-SET,cloudflare@cn,DIRECT
   - RULE-SET,cloudflare,负载均衡
   - RULE-SET,cloudflare_ip,负载均衡,no-resolve
   - RULE-SET,github,负载均衡
+  - RULE-SET,microsoft@cn,DIRECT
+  - RULE-SET,microsoft,负载均衡
   - RULE-SET,youtube,负载均衡
   - RULE-SET,google,负载均衡
   - RULE-SET,google_ip,负载均衡,no-resolve
@@ -156,7 +161,6 @@ rules:
   - RULE-SET,gfw,负载均衡
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
-  - RULE-SET,microsoft,DIRECT
   - RULE-SET,nintendo,DIRECT
   - RULE-SET,cn,DIRECT
   - RULE-SET,cn_ip,DIRECT,no-resolve
