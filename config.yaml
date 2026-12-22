@@ -128,37 +128,37 @@ rule-providers:
 # ---------- 规则路由 ----------
 rules:
   # 内网直连
-  - RULE-SET, private,       DIRECT
-  - RULE-SET, private_ip,    DIRECT,no-resolve
+  - RULE-SET,private,DIRECT
+  - RULE-SET,private_ip,DIRECT,no-resolve
   # 广告拒绝
-  - RULE-SET, ads-AWAvenue,  REJECT
-  - RULE-SET, ads-MetaCubeX, REJECT
+  - RULE-SET,ads-AWAvenue,REJECT
+  - RULE-SET,ads-MetaCubeX,REJECT
   # 自定义规则
-  - RULE-SET, reject,        REJECT
-  - RULE-SET, direct,        DIRECT
-  - RULE-SET, proxy,         负载均衡
+  - RULE-SET,reject,REJECT
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,proxy,负载均衡
   # 分流规则
-  - RULE-SET, ai-VPSDance,   负载均衡
-  - RULE-SET, cloudflare,    负载均衡
-  - RULE-SET, cloudflare_ip, 负载均衡, no-resolve
-  - RULE-SET, github,        负载均衡
-  - RULE-SET, youtube,       负载均衡
-  - RULE-SET, google,        负载均衡
-  - RULE-SET, google_ip,     负载均衡, no-resolve
-  - RULE-SET, x,             负载均衡
-  - RULE-SET, twitter_ip,    负载均衡, no-resolve
-  - RULE-SET, meta,          负载均衡
-  - RULE-SET, facebook_ip,   负载均衡, no-resolve
-  - RULE-SET, telegram,      负载均衡
-  - RULE-SET, telegram_ip,   负载均衡, no-resolve
-  - RULE-SET, tiktok,        负载均衡
-  - RULE-SET, spotify,       负载均衡
-  - RULE-SET, gfw,           负载均衡
-  - RULE-SET, apple,         DIRECT
-  - RULE-SET, bitwarden,     DIRECT
-  - RULE-SET, microsoft,     DIRECT
-  - RULE-SET, nintendo,      DIRECT
-  - RULE-SET, cn,            DIRECT
-  - RULE-SET, cn_ip,         DIRECT, no-resolve
+  - RULE-SET,ai-VPSDance,负载均衡
+  - RULE-SET,cloudflare,负载均衡
+  - RULE-SET,cloudflare_ip,负载均衡,no-resolve
+  - RULE-SET,github,负载均衡
+  - RULE-SET,youtube,负载均衡
+  - RULE-SET,google,负载均衡
+  - RULE-SET,google_ip,负载均衡,no-resolve
+  - RULE-SET,x,负载均衡
+  - RULE-SET,twitter_ip,负载均衡,no-resolve
+  - RULE-SET,meta,负载均衡
+  - RULE-SET,facebook_ip,负载均衡,no-resolve
+  - RULE-SET,telegram,负载均衡
+  - RULE-SET,telegram_ip,负载均衡,no-resolve
+  - RULE-SET,tiktok,负载均衡
+  - RULE-SET,spotify,负载均衡
+  - RULE-SET,gfw,负载均衡
+  - RULE-SET,apple,DIRECT
+  - RULE-SET,bitwarden,DIRECT
+  - RULE-SET,microsoft,DIRECT
+  - RULE-SET,nintendo,DIRECT
+  - RULE-SET,cn,DIRECT
+  - RULE-SET,cn_ip,DIRECT,no-resolve
   # 全局兜底
-  - MATCH,                   负载均衡
+  - MATCH,负载均衡
