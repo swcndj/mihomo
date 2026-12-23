@@ -90,9 +90,7 @@ proxy-groups:
 # ======================================== 规则 ========================================
 # ---------- 锚点 ----------
 DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
-DomainYaml: &DomainYaml {type: http, interval: 86400, behavior: domain, format: yaml}
 IpcidrMrs: &IpcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
-ClassicalYaml: &ClassicalYaml {type: http, interval: 86400, behavior: classical, format: yaml}
 # ---------- 规则订阅 ----------
 rule-providers:
   ads-AWAvenue:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
@@ -105,7 +103,7 @@ rule-providers:
   cloudflare_ip:   {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs"}
   cn:              {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
   cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
-  direct:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.yaml"}
+  direct:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.mrs"}
   gfw:             {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"}
   github:          {<<: *DomainMrs, url: "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
   google:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
@@ -117,11 +115,10 @@ rule-providers:
   nintendo:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs"}
   private:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
   private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
-  proxy:           {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml"}
-  reject:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/reject.yaml"}
+  proxy:           {<<: *DomainMrs, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.mrs"}
+  reject:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/reject.mrs"}
   telegram:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
   telegram_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
-  tiktok:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"}
   x:               {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs"}
   twitter_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs"}
   youtube:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
@@ -138,23 +135,22 @@ rules:
   - RULE-SET,direct,DIRECT
   - RULE-SET,proxy,负载均衡
   # 分流规则
-  - RULE-SET,ai-MetaCubeX,负载均衡
-  - RULE-SET,cloudflare@cn,DIRECT
-  - RULE-SET,cloudflare,负载均衡
-  - RULE-SET,cloudflare_ip,负载均衡,no-resolve
   - RULE-SET,github,负载均衡
   - RULE-SET,microsoft@cn,DIRECT
   - RULE-SET,microsoft,负载均衡
   - RULE-SET,youtube,负载均衡
   - RULE-SET,google,负载均衡
   - RULE-SET,google_ip,负载均衡,no-resolve
+  - RULE-SET,ai-MetaCubeX,负载均衡
+  - RULE-SET,cloudflare@cn,DIRECT
+  - RULE-SET,cloudflare,负载均衡
+  - RULE-SET,cloudflare_ip,负载均衡,no-resolve
   - RULE-SET,x,负载均衡
   - RULE-SET,twitter_ip,负载均衡,no-resolve
   - RULE-SET,meta,负载均衡
   - RULE-SET,facebook_ip,负载均衡,no-resolve
   - RULE-SET,telegram,负载均衡
   - RULE-SET,telegram_ip,负载均衡,no-resolve
-  - RULE-SET,tiktok,负载均衡
   - RULE-SET,gfw,负载均衡
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
