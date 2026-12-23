@@ -1,0 +1,58 @@
+name: Convert YAML to MRS
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'rules/*.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download Mihomo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download \
+            --repo MetaCubeX/mihomo \
+            --pattern 'mihomo-linux-amd64-v1.*.gz' \
+            --dir /tmp/mihomo-release
+
+          FILE=$(find /tmp/mihomo-release -name '*.gz' -print -quit)
+
+          gzip -dc "$FILE" > /tmp/mihomo
+          chmod +x /tmp/mihomo
+
+      - name: Convert YAML to MRS
+        run: |
+          for file in rules/*.yaml; do
+            [ -f "$file" ] || continue
+
+            output="${file%.yaml}.mrs"
+
+            /tmp/mihomo convert-ruleset \
+              domain yaml "$file" "$output"
+          done
+
+      - name: Commit MRS files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add 'rules/*.mrs'
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto convert YAML to MRS"
+            git push
+          fi
