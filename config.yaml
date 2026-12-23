@@ -98,7 +98,6 @@ rule-providers:
   ads-AWAvenue:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
   ads-MetaCubeX:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"}
   ai-MetaCubeX:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"}
-  ai-VPSDance:     {<<: *ClassicalYaml, url: "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/global.yaml"}
   apple:           {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"}
   bitwarden:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs"}
   cloudflare:      {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs"}
@@ -120,7 +119,6 @@ rule-providers:
   private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
   proxy:           {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/proxy.yaml"}
   reject:          {<<: *DomainYaml, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/reject.yaml"}
-  spotify:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs"}
   telegram:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
   telegram_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
   tiktok:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"}
@@ -140,7 +138,7 @@ rules:
   - RULE-SET,direct,DIRECT
   - RULE-SET,proxy,负载均衡
   # 分流规则
-  - RULE-SET,ai-VPSDance,负载均衡
+  - RULE-SET,ai-MetaCubeX,负载均衡
   - RULE-SET,cloudflare@cn,DIRECT
   - RULE-SET,cloudflare,负载均衡
   - RULE-SET,cloudflare_ip,负载均衡,no-resolve
@@ -157,7 +155,6 @@ rules:
   - RULE-SET,telegram,负载均衡
   - RULE-SET,telegram_ip,负载均衡,no-resolve
   - RULE-SET,tiktok,负载均衡
-  - RULE-SET,spotify,负载均衡
   - RULE-SET,gfw,负载均衡
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
