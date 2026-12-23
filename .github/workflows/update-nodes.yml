@@ -1,4 +1,4 @@
-name: Merge Nodes
+name: Update Nodes
 
 on:
   workflow_dispatch:
@@ -20,7 +20,7 @@ jobs:
       - name: Install deps
         run: npm install yaml node-fetch
       - name: Run merge script
-        run: node nodes/merge.js
+        run: node nodes/merge-nodes.js
       - name: Commit & Push
         run: |
           git config --global user.name "github-actions[bot]"
