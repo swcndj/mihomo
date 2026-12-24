@@ -1,0 +1,156 @@
+# ======================================== 全局配置 ========================================
+mixed-port: 7890
+tproxy-port: 7893
+ipv6: false
+allow-lan: true
+log-level: warning
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+external-controller: 0.0.0.0:9090
+external-ui: ui
+external-ui-url: "https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip"
+
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  geoip: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
+  geosite: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
+  mmdb: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb"
+  asn: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb"
+# ======================================== DNS ========================================
+dns:
+  enable: true
+  cache-algorithm: arc
+  prefer-h3: false
+  respect-rules: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  enhanced-mode: redir-host
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query#h3=true
+    - https://doh.pub/dns-query
+  nameserver-policy:
+    'rule-set:ads-AWAvenue,ads-MetaCubeX': rcode://success
+    'rule-set:private,direct,microsoft@cn,cloudflare@cn,apple,bitwarden,nintendo,cn':
+      - https://223.5.5.5/dns-query#h3=true
+      - https://doh.pub/dns-query
+  nameserver:
+    - https://dns.google/dns-query#disable-ipv6=true
+    - https://cloudflare-dns.com/dns-query#disable-ipv6=true
+# ======================================== 域名嗅探 ========================================
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  override-destination: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.push.apple.com"
+# ======================================== Tun模式 ========================================
+tun:
+  enable: false
+  stack: mixed
+  dns-hijack:
+    - "any:53"
+    - "tcp://any:53"
+  auto-route: true
+  auto-redirect: true
+  auto-detect-interface: true
+# ======================================== 代理 ========================================
+# ---------- 锚点 ----------
+ProviderHttp: &ProviderHttp {type: http, interval: 86400, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300}}
+UrlTest: &UrlTest {type: url-test, tolerance: 30}
+LoadBalance: &LoadBalance {type: load-balance, strategy: sticky-sessions}
+# ---------- 代理集合 ----------
+proxy-providers:
+  nodes_http: {<<: *ProviderHttp, url: "https://gh-proxy.com/https://raw.githubusercontent.com/swcndj/mihomo/main/nodes/http.yaml"}
+# ---------- 代理组 ----------
+proxy-groups:
+  - {name: 优选1, <<: *UrlTest, use: [nodes_http], filter: '^\d*[05]\s'}
+  - {name: 优选2, <<: *UrlTest, use: [nodes_http], filter: '^\d*[16]\s'}
+  - {name: 优选3, <<: *UrlTest, use: [nodes_http], filter: '^\d*[27]\s'}
+  - {name: 优选4, <<: *UrlTest, use: [nodes_http], filter: '^\d*[38]\s'}
+  - {name: 优选5, <<: *UrlTest, use: [nodes_http], filter: '^\d*[49]\s'}
+  - {name: 负载均衡, <<: *LoadBalance, proxies: [优选1, 优选2, 优选3, 优选4, 优选5]}
+# ======================================== 规则 ========================================
+# ---------- 锚点 ----------
+DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
+IpcidrMrs: &IpcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
+# ---------- 规则订阅 ----------
+rule-providers:
+  ads-AWAvenue:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"}
+  ads-MetaCubeX:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"}
+  ai-MetaCubeX:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"}
+  apple:           {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"}
+  bitwarden:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bitwarden.mrs"}
+  cloudflare:      {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs"}
+  cloudflare@cn:   {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare@cn.mrs"}
+  cloudflare_ip:   {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs"}
+  cn:              {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
+  cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
+  direct:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.mrs"}
+  gfw:             {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"}
+  github:          {<<: *DomainMrs, url: "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
+  google:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
+  google_ip:       {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"}
+  meta:            {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"}
+  facebook_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs"}
+  microsoft:       {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
+  microsoft@cn:    {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs"}
+  nintendo:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs"}
+  private:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
+  private_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs"}
+  telegram:        {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
+  telegram_ip:     {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
+  x:               {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs"}
+  twitter_ip:      {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs"}
+  youtube:         {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
+# ---------- 规则路由 ----------
+rules:
+  # 内网直连
+  - RULE-SET,private,DIRECT
+  - RULE-SET,private_ip,DIRECT,no-resolve
+  # 广告拒绝
+  - RULE-SET,ads-AWAvenue,REJECT
+  - RULE-SET,ads-MetaCubeX,REJECT
+  # 分流规则
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,youtube,负载均衡
+  - RULE-SET,google,负载均衡
+  - RULE-SET,google_ip,负载均衡,no-resolve
+  - RULE-SET,github,负载均衡
+  - RULE-SET,microsoft@cn,DIRECT
+  - RULE-SET,microsoft,负载均衡
+  - RULE-SET,ai-MetaCubeX,负载均衡
+  - RULE-SET,cloudflare@cn,DIRECT
+  - RULE-SET,cloudflare,负载均衡
+  - RULE-SET,cloudflare_ip,负载均衡,no-resolve
+  - RULE-SET,x,负载均衡
+  - RULE-SET,twitter_ip,负载均衡,no-resolve
+  - RULE-SET,meta,负载均衡
+  - RULE-SET,facebook_ip,负载均衡,no-resolve
+  - RULE-SET,telegram,负载均衡
+  - RULE-SET,telegram_ip,负载均衡,no-resolve
+  - RULE-SET,gfw,负载均衡
+  - RULE-SET,apple,DIRECT
+  - RULE-SET,bitwarden,DIRECT
+  - RULE-SET,nintendo,DIRECT
+  - RULE-SET,cn,DIRECT
+  - RULE-SET,cn_ip,DIRECT,no-resolve
+  # 全局兜底
+  - MATCH,负载均衡
