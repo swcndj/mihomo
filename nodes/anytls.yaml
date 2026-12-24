@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 6508 TW
+    name: 6439 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,17 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 6509 HK
-    server: 5641sdds.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - type: anytls
-    name: 6510 TW
+    name: 6440 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -29,17 +19,27 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 6524 HK
+    name: 6441 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
-    udp: true
     tls: true
     servername: docs.microsoft.com
     sni: docs.microsoft.com
-    skip-cert-verify: false
+    skip-cert-verify: true
   - type: anytls
-    name: 6525 TW
+    name: 6454 HK
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: anytls
+    name: 6455 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -50,7 +50,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6526 TW
+    name: 6456 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -59,7 +59,7 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: false
-  - name: 6557 TW
+  - name: 6496 TW
     server: er8u54dh.df6h451rh.xin
     port: 443
     type: anytls
@@ -67,7 +67,7 @@ proxies:
     udp: true
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 6559 HK
+  - name: 6498 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -76,17 +76,14 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - alpn:
-      - h2
-      - http/1.1
-    name: 6660 TW
-    password: 1aec6745-e793-4326-9b0a-486175a8adb8
-    port: 51299
-    server: taiji.lol
-    skip-cert-verify: true
+  - name: 6859 DE
+    server: de004.fjolskylduoryggisverndar.com
+    port: 443
     type: anytls
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     udp: true
-  - name: 6665 US
+    skip-cert-verify: true
+  - name: 6866 US
     password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
     port: 10022
     server: noded13.gykisjdcth.top
@@ -94,11 +91,29 @@ proxies:
     sni: noded13.gykisjdcth.top
     type: anytls
     udp: true
-  - name: 6959 US
-    server: noded14.gykisjdcth.top
+    x-toolall-mihomo: true
+  - name: 6872 US
+    password: a490467c-f9cc-48a8-a70f-cee03377b971
     port: 10022
-    type: anytls
-    password: c04f2d81-255f-454f-a27e-d5e671b9a807
-    udp: true
-    sni: noded14.gykisjdcth.top
+    server: noded10.gykisjdcth.top
     skip-cert-verify: true
+    sni: noded10.gykisjdcth.top
+    type: anytls
+    udp: true
+  - name: 6873 US
+    type: anytls
+    server: noded16.gykisjdcth.top
+    port: 10022
+    password: b1685d32-6be0-4274-9625-323109811173
+    udp: true
+    sni: noded16.gykisjdcth.top
+  - alpn:
+      - h2
+      - http/1.1
+    name: 6876 TW
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    port: 51299
+    server: taiji.lol
+    skip-cert-verify: true
+    type: anytls
+    udp: true
