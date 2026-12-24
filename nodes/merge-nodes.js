@@ -23,7 +23,7 @@ const BATCH_FIELDS = 'status,countryCode';
 // DNS 解析配置
 const DNS_CONCURRENCY = 30;
 const DNS_TIMEOUT = 5000;
-const DNS_UPSTREAM = ["1.1.1.1","8.8.8.8"];
+const DNS_UPSTREAM = ["8.8.8.8","1.1.1.1"];
 // -------------------------------------------------- 工具函数 --------------------------------------------------
 // 带超时控制的网络请求封装函数
 async function fetchWithTimeout(url, options = {}) {
