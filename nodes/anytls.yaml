@@ -1,6 +1,6 @@
 proxies:
   - type: anytls
-    name: 6448 TW
+    name: 6534 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +10,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 6449 TW
+    name: 6535 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -19,7 +19,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 6450 HK
+    name: 6536 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -28,7 +28,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 6462 HK
+    name: 6548 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -39,7 +39,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6463 TW
+    name: 6549 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -50,7 +50,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6464 TW
+    name: 6550 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -59,15 +59,19 @@ proxies:
     servername: images.ctfassets.net
     sni: images.ctfassets.net
     skip-cert-verify: false
-  - name: 6511 TW
+  - type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
-    type: anytls
     password: 2902c46c8493
     udp: true
+    client-fingerprint: chrome
+    idle-session-check-interval: 30
+    idle-session-timeout: 30
+    min-idle-session: 1
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-  - name: 6513 HK
+    name: 6595 TW
+  - name: 6598 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -76,44 +80,17 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 6879 DE
-    server: de004.fjolskylduoryggisverndar.com
-    port: 443
-    type: anytls
+  - name: 6662 DE
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    udp: true
+    port: 443
+    server: de004.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: 6886 US
-    password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
-    port: 10022
-    server: noded13.gykisjdcth.top
-    skip-cert-verify: true
-    sni: noded13.gykisjdcth.top
     type: anytls
     udp: true
-    x-toolall-mihomo: true
-  - name: 6892 US
-    password: a490467c-f9cc-48a8-a70f-cee03377b971
-    port: 10022
-    server: noded10.gykisjdcth.top
-    skip-cert-verify: true
-    sni: noded10.gykisjdcth.top
-    type: anytls
-    udp: true
-  - name: 6893 US
-    type: anytls
-    server: noded16.gykisjdcth.top
-    port: 10022
-    password: b1685d32-6be0-4274-9625-323109811173
-    udp: true
-    sni: noded16.gykisjdcth.top
-  - alpn:
-      - h2
-      - http/1.1
-    name: 6896 TW
-    password: 1aec6745-e793-4326-9b0a-486175a8adb8
-    port: 51299
-    server: taiji.lol
+  - name: 6947 US
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    port: 443
+    server: us010.fjolskylduoryggisverndar.com
     skip-cert-verify: true
     type: anytls
     udp: true
