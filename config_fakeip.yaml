@@ -8,7 +8,7 @@ unified-delay: true
 tcp-concurrent: true
 profile:
   store-selected: true
-  store-fake-ip: false
+  store-fake-ip: true
 
 external-controller: 0.0.0.0:9090
 external-ui: ui
@@ -30,7 +30,11 @@ dns:
   respect-rules: true
   listen: 0.0.0.0:1053
   ipv6: false
-  enhanced-mode: redir-host
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - rule-set:fakeip-filter
+    - +.loz.dpdns.org
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
@@ -39,7 +43,7 @@ dns:
     - https://doh.pub/dns-query
   nameserver-policy:
     'rule-set:ads-AWAvenue,ads-MetaCubeX': rcode://success
-    'rule-set:private,direct,microsoft@cn,cloudflare@cn,apple,bitwarden,nintendo,cn':
+    'rule-set:private,microsoft@cn,cloudflare@cn,apple,bitwarden,nintendo,direct,cn':
       - https://223.5.5.5/dns-query#h3=true
       - https://doh.pub/dns-query
   nameserver:
@@ -104,6 +108,7 @@ rule-providers:
   cn:              {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
   cn_ip:           {<<: *IpcidrMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
   direct:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/swcndj/mihomo/main/rules/direct.mrs"}
+  fakeip-filter:   {<<: *DomainMrs, url: "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.mrs"}
   gfw:             {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"}
   github:          {<<: *DomainMrs, url: "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
   google:          {<<: *DomainMrs, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
@@ -129,7 +134,6 @@ rules:
   - RULE-SET,ads-AWAvenue,REJECT
   - RULE-SET,ads-MetaCubeX,REJECT
   # 分流规则
-  - RULE-SET,direct,DIRECT
   - RULE-SET,youtube,负载均衡
   - RULE-SET,google,负载均衡
   - RULE-SET,google_ip,负载均衡,no-resolve
@@ -150,6 +154,7 @@ rules:
   - RULE-SET,apple,DIRECT
   - RULE-SET,bitwarden,DIRECT
   - RULE-SET,nintendo,DIRECT
+  - RULE-SET,direct,DIRECT
   - RULE-SET,cn,DIRECT
   - RULE-SET,cn_ip,DIRECT,no-resolve
   # 全局兜底
