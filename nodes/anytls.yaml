@@ -1,6 +1,24 @@
 proxies:
+  - client-fingerprint: random
+    name: 3345 US
+    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+    port: 36779
+    server: 177.2.20.245
+    skip-cert-verify: true
+    sni: www.lamer.com
+    type: anytls
+    udp: true
+  - client-fingerprint: chrome
+    name: 3346 US
+    password: f3153267-c42e-44fc-ae94-b625701af006
+    port: 35754
+    server: 177.2.20.245
+    skip-cert-verify: true
+    sni: www.lamer.com
+    type: anytls
+    udp: true
   - type: anytls
-    name: 6534 TW
+    name: 6714 TW
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -10,7 +28,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: chrome
   - type: anytls
-    name: 6535 TW
+    name: 6715 TW
     server: rtifgjdr.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -19,7 +37,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 6536 HK
+    name: 6716 HK
     server: ibsdsf.df6h451rh.xin
     port: 443
     password: 2902c46c8493
@@ -28,7 +46,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: anytls
-    name: 6548 HK
+    name: 6728 HK
     server: 5641sdds.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -39,7 +57,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6549 TW
+    name: 6729 TW
     server: a54ge.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -50,7 +68,7 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
   - type: anytls
-    name: 6550 TW
+    name: 6730 TW
     server: sdf65h46wr.df6h451rh.xin
     port: 443
     password: 0324fbc29561
@@ -70,8 +88,8 @@ proxies:
     min-idle-session: 1
     sni: px.ads.linkedin.com
     skip-cert-verify: true
-    name: 6595 TW
-  - name: 6598 HK
+    name: 6774 TW
+  - name: 6777 HK
     server: 56481.df6h451rh.xin
     port: 443
     type: anytls
@@ -80,17 +98,25 @@ proxies:
     udp: true
     sni: images.ctfassets.net
     skip-cert-verify: true
-  - name: 6662 DE
+  - name: 6841 US
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    port: 443
+    server: us010.fjolskylduoryggisverndar.com
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - name: 6843 DE
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     port: 443
     server: de004.fjolskylduoryggisverndar.com
     skip-cert-verify: true
     type: anytls
     udp: true
-  - name: 6947 US
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: us010.fjolskylduoryggisverndar.com
+  - name: 6849 FR
+    password: dongtaiwang.com
+    port: 45550
+    server: ip5.934618.xyz
     skip-cert-verify: true
+    sni: ip5.934618.xyz
     type: anytls
     udp: true
