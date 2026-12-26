@@ -10,9 +10,9 @@ proxies:
     min-idle-session: 1
     sni: www.lamer.com
     skip-cert-verify: true
-    name: 2954 US
+    name: 2951 US
   - client-fingerprint: random
-    name: 2955 US
+    name: 2952 US
     password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
     port: 36779
     server: 177.2.20.245
@@ -20,15 +20,7 @@ proxies:
     sni: www.lamer.com
     type: anytls
     udp: true
-  - name: 6892 FR
-    password: dongtaiwang.com
-    port: 45550
-    server: ip5.934618.xyz
-    skip-cert-verify: true
-    sni: ip5.934618.xyz
-    type: anytls
-    udp: true
-  - name: 7169 US
+  - name: 7171 US
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     port: 443
     server: us010.fjolskylduoryggisverndar.com
@@ -36,7 +28,7 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
-  - name: 7182 DE
+  - name: 7185 DE
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     port: 443
     server: de004.fjolskylduoryggisverndar.com
@@ -44,7 +36,15 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
-  - name: 7198 US
+  - name: 7193 FR
+    password: dongtaiwang.com
+    port: 45550
+    server: ip5.934618.xyz
+    skip-cert-verify: true
+    sni: ip5.934618.xyz
+    type: anytls
+    udp: true
+  - name: 7194 US
     type: anytls
     server: us014.fjolskylduoryggisverndar.com
     port: 443
