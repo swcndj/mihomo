@@ -1,6 +1,6 @@
 proxies:
   - client-fingerprint: random
-    name: 3556 US
+    name: 3607 US
     password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
     port: 36779
     server: 177.2.20.245
@@ -9,7 +9,7 @@ proxies:
     type: anytls
     udp: true
   - client-fingerprint: chrome
-    name: 3557 US
+    name: 3608 US
     password: f3153267-c42e-44fc-ae94-b625701af006
     port: 35754
     server: 177.2.20.245
@@ -17,7 +17,7 @@ proxies:
     sni: www.lamer.com
     type: anytls
     udp: true
-  - name: 7181 US
+  - name: 5701 US
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     port: 443
     server: us010.fjolskylduoryggisverndar.com
@@ -25,7 +25,7 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
-  - name: 7196 DE
+  - name: 5715 DE
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     port: 443
     server: de004.fjolskylduoryggisverndar.com
@@ -33,11 +33,14 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
-  - name: 7216 US
+  - name: 5734 HK
+    server: jx-1.44661573.xyz
+    port: 64082
     type: anytls
-    server: us014.fjolskylduoryggisverndar.com
-    port: 443
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    password: 9f2f602f-19f2-4ee9-bd5a-f9038594148d
     udp: true
-    sni: us014.fjolskylduoryggisverndar.com
+    sni: 9527app.site
     skip-cert-verify: true
+    alpn:
+      - h2
+      - http/1.1
