@@ -1,0 +1,80 @@
+name: Update Reject Rules
+
+on:
+  schedule:
+    # 每天北京时间 08:30 执行
+    - cron: '30 0 * * *'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Download and convert reject rules
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mkdir -p rules
+
+          curl -fL \
+            --retry 3 \
+            --connect-timeout 15 \
+            --max-time 120 \
+            "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt" \
+            -o /tmp/reject.txt
+
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+
+          source = Path("/tmp/reject.txt")
+          output = Path("rules/reject.yaml")
+
+          rules = []
+          seen = set()
+
+          for raw in source.read_text(encoding="utf-8-sig").splitlines():
+              rule = raw.strip()
+
+              if not rule or rule.startswith("#"):
+                  continue
+
+              if rule not in seen:
+                  seen.add(rule)
+                  rules.append(rule)
+
+          if not rules:
+              raise RuntimeError("规则列表为空，停止更新")
+
+          with output.open("w", encoding="utf-8") as f:
+              f.write("payload:\n")
+              for rule in rules:
+                  f.write(f"  - {json.dumps(rule, ensure_ascii=False)}\n")
+
+          print(f"转换完成，共 {len(rules)} 条规则")
+          PY
+
+      - name: Commit and push changes
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add rules/reject.yaml
+
+          if git diff --cached --quiet; then
+            echo "规则没有变化，无需提交"
+            exit 0
+          fi
+
+          git commit -m "Auto update reject rules"
+          git push
