@@ -63,7 +63,7 @@ sniffer:
     - "+.push.apple.com"
 # ======================================== Tun模式 ========================================
 tun:
-  enable: false
+  enable: true
   stack: mixed
   dns-hijack:
     - "any:53"
