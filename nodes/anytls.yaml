@@ -1,46 +1,63 @@
 proxies:
   - client-fingerprint: random
-    name: 3607 US
+    name: 3986 US
     password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
     port: 36779
-    server: 177.2.20.245
+    server: 177.2.20.241
     skip-cert-verify: true
     sni: www.lamer.com
+    type: anytls
+    udp: true
+  - name: 7104 JP
+    password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
+    port: 56777
+    server: 177.0.139.170
+    skip-cert-verify: true
+    sni: www.lamer.com.jp
+    type: anytls
+    udp: true
+    x-toolall-mihomo: true
+  - name: 7105 JP
+    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+    port: 56778
+    server: 177.0.139.170
+    skip-cert-verify: true
+    sni: www.lamer.com.jp
+    type: anytls
+    udp: true
+    x-toolall-mihomo: true
+  - client-fingerprint: chrome
+    name: 7345 JP
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    port: 24160
+    server: jp-1.fzvip1.com
+    skip-cert-verify: true
+    sni: www.mihoyo.com
     type: anytls
     udp: true
   - client-fingerprint: chrome
-    name: 3608 US
-    password: f3153267-c42e-44fc-ae94-b625701af006
-    port: 35754
-    server: 177.2.20.245
+    name: 7347 JP
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+    port: 24200
+    server: hk-1.fzvip1.com
     skip-cert-verify: true
-    sni: www.lamer.com
+    sni: www.lamer.com.sg
     type: anytls
     udp: true
-  - name: 5701 US
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: us010.fjolskylduoryggisverndar.com
+  - fingerprint: ""
+    name: 7627 KR
+    password: 5feccf69-6f84-4337-a022-9eb8016f832f
+    port: "58894"
+    server: acco2.vowa88.top
     skip-cert-verify: true
+    sni: vowa88.top
     type: anytls
     udp: true
-    x-toolall-mihomo: true
-  - name: 5715 DE
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: de004.fjolskylduoryggisverndar.com
+    username: 5feccf69-6f84-4337-a022-9eb8016f832f
+  - name: 7635 DE
+    password: a5be33ac-31bd-41c2-b07b-6526528a9395
+    port: 3443
+    server: 084e1d46-0ec4-4271-b135-be4dc0fa792e.norvemalia.cc
     skip-cert-verify: true
+    sni: speedtest-germany-de-normal-01.grandmacdn.cc
     type: anytls
-    udp: true
-    x-toolall-mihomo: true
-  - name: 5734 HK
-    server: jx-1.44661573.xyz
-    port: 64082
-    type: anytls
-    password: 9f2f602f-19f2-4ee9-bd5a-f9038594148d
-    udp: true
-    sni: 9527app.site
-    skip-cert-verify: true
-    alpn:
-      - h2
-      - http/1.1
