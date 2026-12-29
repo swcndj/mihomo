@@ -1,14 +1,5 @@
 proxies:
-  - client-fingerprint: random
-    name: 3986 US
-    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-    port: 36779
-    server: 177.2.20.241
-    skip-cert-verify: true
-    sni: www.lamer.com
-    type: anytls
-    udp: true
-  - name: 7104 JP
+  - name: 7120 JP
     password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
     port: 56777
     server: 177.0.139.170
@@ -17,7 +8,7 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
-  - name: 7105 JP
+  - name: 7121 JP
     password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
     port: 56778
     server: 177.0.139.170
@@ -26,8 +17,89 @@ proxies:
     type: anytls
     udp: true
     x-toolall-mihomo: true
+  - client-fingerprint: random
+    name: 7199 US
+    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+    port: 36779
+    server: 177.2.20.241
+    skip-cert-verify: true
+    sni: www.lamer.com
+    type: anytls
+    udp: true
+  - type: anytls
+    server: de.85s.me
+    port: 443
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    udp: true
+    client-fingerprint: chrome
+    idle-session-check-interval: 30
+    idle-session-timeout: 30
+    min-idle-session: 1
+    sni: 127.0.0.1
+    skip-cert-verify: true
+    name: 7291 DE
+  - type: anytls
+    server: tw.85s.me
+    port: 443
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    udp: true
+    client-fingerprint: chrome
+    idle-session-check-interval: 30
+    idle-session-timeout: 30
+    min-idle-session: 1
+    sni: 127.0.0.1
+    skip-cert-verify: true
+    name: 7294 TW
+  - name: 7652 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51305
+    server: hk.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
+  - name: 7653 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51341
+    server: tw.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
+  - name: 7654 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51310
+    server: hk.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
+  - name: 7655 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51306
+    server: hk.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
+  - name: 7656 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51308
+    server: hk.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
+  - name: 7657 TW
+    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+    port: 51307
+    server: hk.huidu51.com
+    skip-cert-verify: true
+    sni: huiduzl892.com
+    type: anytls
+    udp: true
   - client-fingerprint: chrome
-    name: 7345 JP
+    name: 7659 JP
     password: bd596c57-76fe-4da7-8832-4fa46c67d02d
     port: 24160
     server: jp-1.fzvip1.com
@@ -36,7 +108,7 @@ proxies:
     type: anytls
     udp: true
   - client-fingerprint: chrome
-    name: 7347 JP
+    name: 7660 JP
     password: bd596c57-76fe-4da7-8832-4fa46c67d02d
     port: 24200
     server: hk-1.fzvip1.com
@@ -44,20 +116,3 @@ proxies:
     sni: www.lamer.com.sg
     type: anytls
     udp: true
-  - fingerprint: ""
-    name: 7627 KR
-    password: 5feccf69-6f84-4337-a022-9eb8016f832f
-    port: "58894"
-    server: acco2.vowa88.top
-    skip-cert-verify: true
-    sni: vowa88.top
-    type: anytls
-    udp: true
-    username: 5feccf69-6f84-4337-a022-9eb8016f832f
-  - name: 7635 DE
-    password: a5be33ac-31bd-41c2-b07b-6526528a9395
-    port: 3443
-    server: 084e1d46-0ec4-4271-b135-be4dc0fa792e.norvemalia.cc
-    skip-cert-verify: true
-    sni: speedtest-germany-de-normal-01.grandmacdn.cc
-    type: anytls
