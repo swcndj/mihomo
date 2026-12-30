@@ -1,22 +1,4 @@
 proxies:
-  - name: 7251 JP
-    password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
-    port: 56777
-    server: 177.0.139.170
-    skip-cert-verify: true
-    sni: www.lamer.com.jp
-    type: anytls
-    udp: true
-    x-toolall-mihomo: true
-  - name: 7252 JP
-    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-    port: 56778
-    server: 177.0.139.170
-    skip-cert-verify: true
-    sni: www.lamer.com.jp
-    type: anytls
-    udp: true
-    x-toolall-mihomo: true
   - type: anytls
     server: de.85s.me
     port: 443
@@ -28,7 +10,7 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7406 DE
+    name: 7427 DE
   - type: anytls
     server: tw.85s.me
     port: 443
@@ -40,98 +22,14 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7409 TW
-  - name: 7796 TW
-    type: anytls
-    server: male.windd.pics
-    port: 34027
-    password: 501360df-b016-4a2f-afad-bfc224b19253
-    udp: true
+    name: 7430 TW
+  - fingerprint: ""
+    name: 7767 SG
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: mo.85s.me
     skip-cert-verify: true
-  - name: 7797 HK
-    type: anytls
-    server: h1.woyaosongwaimai.top
-    port: 55014
-    password: 9a172c5c-65b1-42a6-9d76-8e7f50e603df
-    udp: true
-    sni: atlkr1.jueduibupao.top
-  - name: 7799 TW
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51305
-    server: hk.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
+    sni: 127.0.0.1
     type: anytls
     udp: true
-  - name: 7800 TW
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51307
-    server: hk.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
-    type: anytls
-    udp: true
-  - name: 7801 TW
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51310
-    server: hk.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
-    type: anytls
-    udp: true
-  - name: 7802 TW
-    server: us.huidu51.com
-    port: 51332
-    type: anytls
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    udp: true
-    sni: huiduzl892.com
-    skip-cert-verify: true
-  - name: 7803 TW
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51306
-    server: hk.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
-    type: anytls
-    udp: true
-  - name: 7804 TW
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51341
-    server: tw.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
-    type: anytls
-    udp: true
-  - name: 7805 TW
-    server: us.huidu51.com
-    port: 51331
-    type: anytls
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    udp: true
-    sni: huiduzl892.com
-    skip-cert-verify: true
-  - name: 7806 KR
-    password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-    port: 51308
-    server: hk.huidu51.com
-    skip-cert-verify: true
-    sni: huiduzl892.com
-    type: anytls
-    udp: true
-  - name: 7807 HK
-    server: hk2.ztjcloud.org
-    port: 8445
-    type: anytls
-    password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
-    udp: true
-    sni: hk2.ztjcloud.org
-    skip-cert-verify: true
-  - name: 7808 HK
-    server: hk4.ztjcloud.org
-    port: 8444
-    type: anytls
-    password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
-    udp: true
-    sni: hk4.ztjcloud.org
-    skip-cert-verify: true
+    username: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
