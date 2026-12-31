@@ -10,7 +10,7 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7431 DE
+    name: 7424 DE
   - type: anytls
     server: tw.85s.me
     port: 443
@@ -22,14 +22,26 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7434 TW
-  - fingerprint: ""
-    name: 7807 SG
-    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
-    port: 443
-    server: mo.85s.me
+    name: 7427 TW
+  - type: anytls
+    server: ip5.934618.xyz
+    port: 55001
+    password: dongtaiwang.com
+    udp: true
+    client-fingerprint: chrome
+    idle-session-check-interval: 30
+    idle-session-timeout: 30
+    min-idle-session: 1
+    sni: ip5.934618.xyz
     skip-cert-verify: true
-    sni: 127.0.0.1
+    name: 7429 FR
+  - fingerprint: ""
+    name: 7773 HK
+    password: e20a6fda-ef1e-4523-8e04-4d67d5560f04
+    port: 2033
+    server: us1.wmcdn.top
+    skip-cert-verify: true
+    sni: ""
     type: anytls
     udp: true
-    username: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    username: e20a6fda-ef1e-4523-8e04-4d67d5560f04
