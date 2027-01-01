@@ -1,4 +1,12 @@
 proxies:
+  - name: 7285 US
+    password: 36a06b00fd6590f1
+    port: 8444
+    server: 192.238.239.218
+    skip-cert-verify: true
+    sni: www.microsoft.com
+    type: anytls
+    udp: true
   - type: anytls
     server: de.85s.me
     port: 443
@@ -10,7 +18,7 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7424 DE
+    name: 7491 DE
   - type: anytls
     server: tw.85s.me
     port: 443
@@ -22,7 +30,7 @@ proxies:
     min-idle-session: 1
     sni: 127.0.0.1
     skip-cert-verify: true
-    name: 7427 TW
+    name: 7494 TW
   - type: anytls
     server: ip5.934618.xyz
     port: 55001
@@ -34,9 +42,9 @@ proxies:
     min-idle-session: 1
     sni: ip5.934618.xyz
     skip-cert-verify: true
-    name: 7429 FR
+    name: 7496 FR
   - fingerprint: ""
-    name: 7773 HK
+    name: 7860 HK
     password: e20a6fda-ef1e-4523-8e04-4d67d5560f04
     port: 2033
     server: us1.wmcdn.top
